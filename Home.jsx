@@ -14,7 +14,6 @@ function homeMarkup({ header, footer }) {
           <h1 id="heroTitle">Thoughtful care. A stronger next step.</h1>
           <p class="home-video-hero-description" id="heroText">Orthopedic consultations for joint, bone and mobility concerns, with care guided by Dr. Parvinder Singh Arora.</p>
           <div class="home-video-hero-actions"><a class="btn" id="heroCta" href="/appointment/"><span id="heroCtaLabel">Book an appointment</span><span data-react-icon="arrow-out"></span></a><a class="home-hero-secondary-link" href="/treatments/">Explore treatments <span data-react-icon="arrow-right"></span></a></div>
-          <a class="home-hero-phone" href="tel:+919871189004"><span data-react-icon="phone"></span> +91 98711 89004</a>
           <div class="home-video-hero-proof"><span>Experienced specialists</span><span>Personalised consultations</span><span>Two care teams</span></div>
         </div>
         <div class="home-video-hero-controls" aria-label="Homepage feature slides">
