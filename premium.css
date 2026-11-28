@@ -2098,8 +2098,11 @@ body.home-page .home-speciality-card-content p { margin-bottom: 10px; font-size:
 body.home-page .home-speciality-card-content ul { gap: 7px; margin: 11px 0 16px; }
 body.home-page .home-speciality-card-content li { font-size: 11px; }
 body.home-page .home-speciality-card-content .btn { min-height: 38px; padding: 10px 15px; }
+body.home-page .home-speciality-section { scroll-margin-top: 118px; }
+body.home-page .home-speciality-card-image { height: clamp(195px, 18vw, 245px); }
 
 body.home-page .home-trust-reviews { padding: 58px 0; background: #f5efe6; }
+body.home-page .home-trust-reviews { display: block; }
 body.home-page .home-trust-reviews-grid { grid-template-columns: .82fr 1.18fr; align-items: start; gap: clamp(28px, 3.2vw, 48px); }
 body.home-page .home-trust-panel { padding: 0; border-radius: 0; background: transparent; }
 body.home-page .home-trust-panel > .eyebrow,
