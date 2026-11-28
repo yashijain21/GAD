@@ -2080,3 +2080,51 @@ body.home-page .home-speciality-card:hover { transform: translateY(-2px); box-sh
   body.home-page .home-speciality-card-content > div { gap: 13px; }
   body.home-page .home-speciality-card-content .btn, body.home-page .home-speciality-card-content > div > a:not(.btn) { font-size: 10px; }
 }
+
+/* Keep specialty photography in its own panel; old homepage image rules were absolute. */
+body.home-page .home-speciality-card > img.home-speciality-card-image { position: static; inset: auto; display: block; flex: 0 0 auto; }
+body.home-page .home-speciality-card-content { position: static; flex: 1 0 auto; }
+
+/* Treatment catalogue with category filters and four equal editorial cards. */
+body.home-page .home-treatments-section { padding: clamp(60px, 6.2vw, 84px) 0; background: #f2e9dd; }
+body.home-page .home-treatments-section .home-section-heading { align-items: flex-end; margin-bottom: 26px; }
+body.home-page .home-treatments-section .home-section-heading > div { max-width: 680px; }
+body.home-page .home-treatments-section .home-section-heading .eyebrow { color: #6c7068; font: 700 10px/1.3 var(--font-ui) !important; letter-spacing: .13em; }
+body.home-page .home-treatments-section .home-section-heading h2 { margin: 12px 0 8px; color: #183a30; font: 700 clamp(34px, 3.4vw, 46px)/1.12 Georgia, "Times New Roman", serif !important; letter-spacing: -.035em; }
+body.home-page .home-treatments-section .home-section-heading p { margin: 0; color: #697168; font: 400 13px/1.65 var(--font-ui); }
+.home-treatment-filters { display: flex; flex: 0 0 auto; align-items: center; gap: 6px; margin-bottom: 5px; padding: 4px; border: 1px solid #ddd2c3; border-radius: 999px; background: #f8f3ec; }
+.home-treatment-filters button { min-height: 36px; padding: 9px 15px; border: 0; border-radius: 99px; background: transparent; color: #40544a; font: 600 11px/1 var(--font-ui); cursor: pointer; transition: color .18s, background .18s, box-shadow .18s; }
+.home-treatment-filters button:hover { background: #e8ded1; }
+.home-treatment-filters button.is-active { background: #173b30; color: #fff; box-shadow: 0 2px 5px #173b3020; }
+.home-treatment-filters button:focus-visible { outline: 2px solid #80674d; outline-offset: 2px; }
+body.home-page .home-treatment-cards { grid-template-columns: repeat(4, minmax(0,1fr)); align-items: stretch; gap: 16px; }
+body.home-page .home-treatment-cards > a { display: flex; min-width: 0; flex-direction: column; border: 1px solid #ece5db; border-radius: 13px; background: #fff; box-shadow: 0 3px 9px #4537260a; }
+body.home-page .home-treatment-cards > a.is-filter-hidden { display: none !important; }
+body.home-page .home-treatment-cards > a > img { display: block; width: calc(100% - 32px); height: clamp(145px, 15.3vw, 210px); flex: 0 0 auto; margin: 16px 16px 0; border-radius: 8px; object-fit: cover; object-position: center 40%; }
+body.home-page .home-treatment-cards > a > span { display: flex; flex: 1 1 auto; flex-direction: column; gap: 7px; padding: 13px 17px 18px; }
+body.home-page .home-treatment-cards small { color: #777568; font: 500 10px/1.3 var(--font-ui); letter-spacing: .02em; }
+body.home-page .home-treatment-cards b { color: #183a30; font: 650 18px/1.25 var(--font-ui); }
+body.home-page .home-treatment-cards > a > span > span { color: #5f6963; font: 400 12px/1.6 var(--font-ui); }
+body.home-page .home-treatment-cards em { display: inline-flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 15px; color: #143c30; font: 600 11px/1.2 var(--font-ui); font-style: normal; }
+body.home-page .home-treatment-cards em i { position: static; color: inherit; font-style: normal; }
+@media (max-width: 980px) {
+  body.home-page .home-treatment-cards { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  body.home-page .home-treatment-cards > a > img { height: clamp(170px, 24vw, 230px); }
+}
+@media (max-width: 760px) {
+  body.home-page .home-treatments-section { padding: 50px 0; }
+  body.home-page .home-treatments-section .home-section-heading { align-items: flex-start; gap: 17px; }
+  body.home-page .home-treatments-section .home-section-heading h2 { font-size: clamp(30px, 7vw, 38px) !important; }
+  .home-treatment-filters { align-self: flex-start; }
+  .home-treatment-filters button { min-height: 33px; padding: 8px 13px; font-size: 10px; }
+  body.home-page .home-treatment-cards > a > img { width: calc(100% - 24px); height: clamp(140px, 39vw, 200px); margin: 12px 12px 0; }
+  body.home-page .home-treatment-cards > a > span { padding: 11px 12px 15px; }
+  body.home-page .home-treatment-cards b { font-size: 15px; }
+  body.home-page .home-treatment-cards > a > span > span { font-size: 10px; }
+}
+@media (max-width: 430px) {
+  body.home-page .home-treatment-cards { grid-template-columns: 1fr; }
+  body.home-page .home-treatment-cards > a:not(.is-filter-hidden) { display: grid; grid-template-columns: 112px 1fr; }
+  body.home-page .home-treatment-cards > a > img { width: 100%; height: 100%; min-height: 150px; margin: 0; border-radius: 12px 0 0 12px; }
+  body.home-page .home-treatment-cards > a > span { min-height: 150px; }
+}

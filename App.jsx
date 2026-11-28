@@ -1028,6 +1028,31 @@ function App() {
         ? window.setInterval(() => setSlide(activeSlide + 1), 7000)
         : null;
 
+    const treatmentFilterButtons = Array.from(
+      document.querySelectorAll("[data-treatment-filter]"),
+    );
+    const treatmentCards = Array.from(
+      document.querySelectorAll("[data-treatment-card]"),
+    );
+    const treatmentFilterHandlers = treatmentFilterButtons.map((button) => {
+      const handler = () => {
+        const selected = button.dataset.treatmentFilter;
+        treatmentFilterButtons.forEach((filterButton) => {
+          const isActive = filterButton === button;
+          filterButton.classList.toggle("is-active", isActive);
+          filterButton.setAttribute("aria-pressed", String(isActive));
+        });
+        treatmentCards.forEach((card) => {
+          const isVisible =
+            selected === "all" || card.dataset.treatmentCategory === selected;
+          card.classList.toggle("is-filter-hidden", !isVisible);
+          card.setAttribute("aria-hidden", String(!isVisible));
+        });
+      };
+      button.addEventListener("click", handler);
+      return { button, handler };
+    });
+
     const form = document.getElementById("bookingForm");
     const onSubmit = (e) => {
       e.preventDefault();
@@ -1123,6 +1148,9 @@ function App() {
       mobileHeroQuery.removeEventListener?.("change", onHeroBreakpointChange);
       dotHandlers.forEach(({ dot, handler }) =>
         dot.removeEventListener("click", handler),
+      );
+      treatmentFilterHandlers.forEach(({ button, handler }) =>
+        button.removeEventListener("click", handler),
       );
       if (carouselTimer !== null) window.clearInterval(carouselTimer);
       form?.removeEventListener("submit", onSubmit);
