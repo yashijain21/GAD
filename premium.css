@@ -2089,7 +2089,7 @@ body.home-page .home-speciality-card-content { position: static; flex: 1 0 auto;
 body.home-page .home-speciality-section { padding-top: 68px; padding-bottom: 68px; }
 body.home-page .home-speciality-section .home-section-heading { margin-bottom: 32px; }
 body.home-page .home-speciality-section .home-section-heading h2 { font-size: clamp(34px, 3.5vw, 44px) !important; }
-body.home-page .home-speciality-cards { gap: 22px; }
+body.home-page .home-speciality-cards { width: min(1160px, 100%); margin-right: auto; margin-left: auto; gap: 22px; }
 body.home-page .home-speciality-card-head { min-height: 58px; padding: 13px 22px 8px; }
 body.home-page .home-speciality-card-image { height: clamp(205px, 20vw, 275px); }
 body.home-page .home-speciality-card-content { padding: 16px 22px 20px; }
@@ -2101,7 +2101,7 @@ body.home-page .home-speciality-card-content .btn { min-height: 38px; padding: 1
 body.home-page .home-speciality-section { scroll-margin-top: 118px; }
 body.home-page .home-speciality-card-image { height: clamp(195px, 18vw, 245px); }
 
-body.home-page .home-trust-reviews { padding: 58px 0; background: #f5efe6; }
+body.home-page .home-trust-reviews { padding: 58px 0; background: #faf8f3; }
 body.home-page .home-trust-reviews { display: block; }
 body.home-page .home-trust-reviews-grid { grid-template-columns: .82fr 1.18fr; align-items: start; gap: clamp(28px, 3.2vw, 48px); }
 body.home-page .home-trust-panel { padding: 0; border-radius: 0; background: transparent; }
@@ -2128,12 +2128,29 @@ body.home-page .home-testimonial-panel .home-quote blockquote { margin: 0 0 10px
 body.home-page .home-testimonial-panel .home-quote > b { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; color: #14392f; font: 650 11px/1.4 var(--font-ui); }
 body.home-page .home-testimonial-panel .home-quote > b span { margin: 0; color: #707a73; font: 400 9px/1.4 var(--font-ui); text-align: right; }
 body.home-page .home-testimonial-panel .disclaimer { margin: 12px 0 0; color: #707a73; font: italic 10px/1.5 var(--font-ui); }
+body.home-page .home-doctors-section { background: #f4ede3; }
+body.home-page .home-doctors-section .home-doctors-section-heading { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 0 auto 28px; text-align: center; }
+body.home-page .home-doctors-section-heading > div { max-width: 760px; }
+body.home-page .home-doctors-section-heading .eyebrow { color: #68736b; font: 700 10px/1.4 var(--font-ui) !important; letter-spacing: .13em; }
+body.home-page .home-doctors-section-heading h2 { margin: 10px 0 9px; color: #12392f; font: 700 clamp(32px, 3.2vw, 42px)/1.12 Georgia, "Times New Roman", serif !important; letter-spacing: -.025em; }
+body.home-page .home-doctors-section-heading p { margin: 0; color: #626e66; font: 400 13px/1.7 var(--font-ui); }
+body.home-page .home-doctors-section-heading > .home-inline-link { margin-top: 12px; font-size: 10px; }
+body.home-page .home-doctor-feature-grid { width: min(1080px, 100%); margin: 0 auto; gap: 22px; }
+body.home-page .home-doctor-feature { grid-template-columns: 130px minmax(0,1fr); min-height: 300px; gap: 20px; padding: 25px; border-color: #e8e1d7; border-radius: 12px; background: #fffdfa; }
+body.home-page .home-doctor-portrait { width: 122px; height: 122px; border-width: 4px; }
+body.home-page .home-doctor-feature-copy .eyebrow { color: #68736b; font: 700 9px/1.4 var(--font-ui) !important; letter-spacing: .1em; }
+body.home-page .home-doctor-feature-copy h3 { color: #12392f; font: 700 22px/1.25 Georgia, "Times New Roman", serif !important; }
+body.home-page .home-doctor-feature-copy p { color: #626e66; font: 400 12px/1.7 var(--font-ui); }
 @media (max-width: 760px) {
   body.home-page .home-speciality-section { padding: 50px 0; }
   body.home-page .home-speciality-card-image { height: clamp(190px, 58vw, 245px); }
   body.home-page .home-speciality-card-content { padding: 15px 16px 18px; }
   body.home-page .home-trust-reviews { padding: 48px 0; }
   body.home-page .home-trust-reviews-grid { grid-template-columns: 1fr; gap: 34px; }
+  body.home-page .home-speciality-cards, body.home-page .home-doctor-feature-grid { width: 100%; }
+  body.home-page .home-doctors-section .home-doctors-section-heading { margin-bottom: 22px; }
+  body.home-page .home-doctor-feature { grid-template-columns: 82px minmax(0,1fr); min-height: 0; gap: 14px; padding: 16px; }
+  body.home-page .home-doctor-portrait { width: 78px; height: 78px; }
   body.home-page .home-testimonial-panel .home-quote { padding: 14px; }
   body.home-page .home-testimonial-panel .home-quote > b { align-items: flex-start; flex-direction: column; gap: 3px; }
   body.home-page .home-testimonial-panel .home-quote > b span { text-align: left; }
