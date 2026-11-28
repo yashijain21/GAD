@@ -2033,3 +2033,50 @@ body.home-page .home-about-copy .home-inline-link { color: #173d32; font: 500 12
   body.home-page .home-about-facts b { font-size: 20px; }
   body.home-page .home-about-facts span { font-size: 9px; }
 }
+
+/* Core specialties: centered editorial introduction and substantial service cards. */
+body.home-page .home-speciality-section { padding: clamp(68px, 7.2vw, 98px) 0 clamp(60px, 6vw, 82px); background: #e9ddcd; }
+body.home-page .home-speciality-section .home-section-heading { display: flex; flex-direction: column; align-items: center; gap: 0; margin: 0 auto 48px; text-align: center; }
+body.home-page .home-speciality-section .home-section-heading > div { width: min(850px, 100%); }
+body.home-page .home-speciality-section .home-section-heading .eyebrow { color: #6e7168; font: 700 10px/1.3 var(--font-ui) !important; letter-spacing: .14em; }
+body.home-page .home-speciality-section .home-section-heading h2 { max-width: 780px; margin: 14px auto 9px; color: #153a30; font: 700 clamp(38px, 4vw, 50px)/1.12 Georgia, "Times New Roman", serif !important; letter-spacing: -.035em; text-wrap: balance; }
+body.home-page .home-speciality-section .home-section-heading p { max-width: 790px; margin: 0 auto; color: #697168; font: 400 14px/1.7 var(--font-ui); }
+body.home-page .home-speciality-cards { grid-template-columns: repeat(2, minmax(0,1fr)); align-items: stretch; gap: 26px; }
+body.home-page .home-speciality-card { min-height: 0; border: 1px solid #eee9e1; border-radius: 14px; background: #fff; box-shadow: 0 2px 6px #4638280a; }
+body.home-page .home-speciality-card-head { min-height: 68px; gap: 10px; padding: 17px 28px 11px; }
+body.home-page .home-speciality-card-head img { width: 34px; height: 34px; flex: 0 0 34px; padding: 2px; border: 1px solid #ede9e2; }
+body.home-page .home-speciality-card-head > span:not(.home-speciality-symbol) { padding: 8px 13px; border-radius: 99px; background: #e9e3d9; color: #1b4034; font: 700 10px/1 var(--font-ui); letter-spacing: .12em; }
+body.home-page .home-speciality-card-head > .home-speciality-symbol { display: grid; width: 25px; height: 25px; flex: 0 0 25px; margin-left: auto; place-items: center; color: #143c30; font: 500 24px/1 var(--font-ui); }
+body.home-page .home-speciality-card-image { width: calc(100% - 56px); height: clamp(245px, 23vw, 340px); margin: 0 28px; border-radius: 8px; object-fit: cover; object-position: center 42%; }
+body.home-page .home-speciality-card-content { padding: 21px 28px 27px; }
+body.home-page .home-speciality-card-content h3 { margin: 0 0 9px; color: #14392e; font: 700 clamp(22px, 2vw, 27px)/1.16 Georgia, "Times New Roman", serif; letter-spacing: -.025em; }
+body.home-page .home-speciality-card-content p { margin: 0 0 17px; color: #626d65; font: 400 14px/1.65 var(--font-ui); }
+body.home-page .home-speciality-card-content ul { gap: 10px; margin: 17px 0 27px; }
+body.home-page .home-speciality-card-content li { gap: 10px; color: #283b33; font: 400 12px/1.35 var(--font-ui); }
+body.home-page .home-speciality-card-content li::before { width: 17px; height: 17px; flex-basis: 17px; border-color: #2d5546; color: #1d4a39; font-size: 10px; }
+body.home-page .home-speciality-card-content > div { gap: 18px; }
+body.home-page .home-speciality-card-content .btn { min-height: 42px; padding: 12px 17px; background: #07382d; font: 600 12px/1 var(--font-ui); }
+body.home-page .home-speciality-card-content > div > a:not(.btn) { color: #153f32; font: 500 12px/1.3 var(--font-ui); }
+body.home-page .home-speciality-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px #382b1c12; }
+@media (max-width: 980px) {
+  body.home-page .home-speciality-card-head { padding-right: 20px; padding-left: 20px; }
+  body.home-page .home-speciality-card-image { width: calc(100% - 40px); height: clamp(220px, 28vw, 290px); margin-right: 20px; margin-left: 20px; }
+  body.home-page .home-speciality-card-content { padding-right: 20px; padding-left: 20px; }
+}
+@media (max-width: 760px) {
+  body.home-page .home-speciality-section { padding: 54px 0 50px; }
+  body.home-page .home-speciality-section .home-section-heading { align-items: center; margin-bottom: 27px; text-align: center; }
+  body.home-page .home-speciality-section .home-section-heading h2 { max-width: 550px; font-size: clamp(32px, 8vw, 40px) !important; }
+  body.home-page .home-speciality-section .home-section-heading p { font-size: 12px; }
+  body.home-page .home-speciality-cards { grid-template-columns: 1fr; gap: 16px; }
+  body.home-page .home-speciality-card-head { min-height: 57px; padding: 12px 16px 9px; }
+  body.home-page .home-speciality-card-head img { width: 30px; height: 30px; flex-basis: 30px; }
+  body.home-page .home-speciality-card-head > span:not(.home-speciality-symbol) { padding: 7px 10px; font-size: 9px; }
+  body.home-page .home-speciality-card-image { width: calc(100% - 32px); height: clamp(205px, 58vw, 280px); margin: 0 16px; }
+  body.home-page .home-speciality-card-content { padding: 17px 16px 20px; }
+  body.home-page .home-speciality-card-content h3 { font-size: 23px; }
+  body.home-page .home-speciality-card-content p { font-size: 12px; }
+  body.home-page .home-speciality-card-content li { font-size: 11px; }
+  body.home-page .home-speciality-card-content > div { gap: 13px; }
+  body.home-page .home-speciality-card-content .btn, body.home-page .home-speciality-card-content > div > a:not(.btn) { font-size: 10px; }
+}
