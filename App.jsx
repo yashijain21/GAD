@@ -50,6 +50,8 @@ const reactAttributeNames = {
   allowfullscreen: "allowFullScreen",
   frameborder: "frameBorder",
   readonly: "readOnly",
+  autoplay: "autoPlay",
+  playsinline: "playsInline",
   maxlength: "maxLength",
   colspan: "colSpan",
   rowspan: "rowSpan",
@@ -67,6 +69,8 @@ const booleanAttributes = new Set([
   "required",
   "readOnly",
   "autoFocus",
+  "autoPlay",
+  "playsInline",
   "hidden",
   "open",
   "controls",
@@ -451,7 +455,7 @@ function header() {
       ],
     },
   ];
-  return `<div class="scroll-progress" aria-hidden="true"><span></span></div><div class="topline"><div class="wrap"><span><strong>GAD Advanced Clinics</strong> &nbsp;|&nbsp; Janakpuri, West Delhi</span><span>Care for every step forward</span></div></div><header><div class="wrap nav"><a class="brand" href="/" aria-label="GAD Clinics home"><span class="brand-logos"><img src="/joint-replacement-logo.png" alt="GAD Clinics orthopedic logo"><span class="clinic-name">GAD ADVANCED ORTHO GYNAE &amp; INFERTILITY CLINICS</span><img src="/little-steps-ivf-logo.png" alt="Little Steps IVF logo"></span></a><button class="mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span data-react-icon="menu"></span></button><nav class="links" id="site-navigation" aria-label="Main navigation"><div class="mobile-ivf-identity"><img src="/little-steps-ivf-logo.png" alt=""><span>Little Steps IVF</span></div><a href="/">Home</a><a href="/about/">About Us</a><div class="nav-dropdown treatments-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="treatments-mega-menu">Treatments <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu treatments-mega-menu" id="treatments-mega-menu"><div class="mega-specialties">${groups.map((group, index) => `<details class="mega-specialty" open><summary class="mega-specialty-heading"><span class="eyebrow">${group.label}</span><span class="mega-doctor">${group.doctor.name}</span><span class="mega-designation">${group.doctor.title}</span></summary><a class="mega-doctor-profile" href="${group.doctorUrl}">Meet ${group.doctor.name} <span data-react-icon="arrow-out"></span></a><div class="mega-treatment-links">${group.slugs.map((k) => `<a href="${treatmentHref(k)}">${treatments[k][0]}<span data-react-icon="arrow-out"></span></a>`).join("")}</div><a class="mega-all-link" href="${group.landing}">View all ${index === 0 ? "Orthopaedic" : "IVF"} treatments <span data-react-icon="arrow-right"></span></a></details>`).join("")}</div><a class="mega-overview-link" href="/treatments/">Explore all treatments <span data-react-icon="arrow-out"></span></a></div></div><a href="/doctors/">Our Doctors</a><div class="nav-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false">Patient Resources <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu"><a href="/reviews/">Patient reviews</a></div></div></nav><div class="nav-actions"><a class="btn" href="/appointment/">Book an Appointment <span><span data-react-icon="arrow-out"></span></span></a></div></div></header>`;
+  return `<div class="scroll-progress" aria-hidden="true"><span></span></div><div class="topline"><div class="wrap"><span><strong>GAD Advanced Clinics</strong> &nbsp;|&nbsp; Janakpuri, West Delhi</span><span>Care for every step forward</span></div></div><header><div class="wrap nav"><a class="brand" href="/" aria-label="GAD Clinics home"><span class="brand-logos"><img src="/joint-replacement-logo.png" alt="GAD Clinics orthopedic logo"><span class="clinic-name">GAD ADVANCED ORTHO GYNAE &amp; INFERTILITY CLINICS</span><img src="/little-steps-ivf-logo.png" alt="Little Steps IVF logo"></span></a><button class="mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span data-react-icon="menu"></span></button><nav class="links" id="site-navigation" aria-label="Main navigation"><div class="mobile-ivf-identity"><img src="/little-steps-ivf-logo.png" alt=""><span>Little Steps IVF</span></div><a href="/">Home</a><a href="/about/">About Us</a><div class="nav-dropdown treatments-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="treatments-mega-menu">Treatments <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu treatments-mega-menu" id="treatments-mega-menu"><div class="mega-specialties">${groups.map((group, index) => `<details class="mega-specialty" open><summary class="mega-specialty-heading"><span class="eyebrow">${group.label}</span><span class="mega-doctor">${group.doctor.name}</span><span class="mega-designation">${group.doctor.title}</span></summary><a class="mega-doctor-profile" href="${group.doctorUrl}">Meet ${group.doctor.name} <span data-react-icon="arrow-out"></span></a><div class="mega-treatment-links">${group.slugs.map((k) => `<a href="${treatmentHref(k)}">${treatments[k][0]}<span data-react-icon="arrow-out"></span></a>`).join("")}</div><a class="mega-all-link" href="${group.landing}">View all ${index === 0 ? "Orthopaedic" : "IVF"} treatments <span data-react-icon="arrow-right"></span></a></details>`).join("")}</div><a class="mega-overview-link" href="/treatments/">Explore all treatments <span data-react-icon="arrow-out"></span></a></div></div><div class="nav-dropdown doctors-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="doctors-mega-menu">Our Doctors <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu doctors-mega-menu" id="doctors-mega-menu"><span class="eyebrow">MEET YOUR SPECIALISTS</span><div class="doctors-mega-grid"><a class="doctors-mega-card" href="/doctors/dr-parvinder-singh-arora/"><img src="/dr-parvinder-singh-arora.png" alt=""><span><small>ORTHOPAEDICS</small><strong>Dr. Parvinder Singh Arora</strong><em>Joint replacement &amp; orthopaedic care</em><b>View profile <span data-react-icon="arrow-out"></span></b></span></a><a class="doctors-mega-card" href="/doctors/dr-simrandeep-kaur/"><img src="/dr-simrandeep-kaur.png" alt=""><span><small>IVF &amp; GYNAECOLOGY</small><strong>Dr. Simrandeep Kaur</strong><em>Fertility and women’s health</em><b>View profile <span data-react-icon="arrow-out"></span></b></span></a></div><a class="mega-overview-link" href="/doctors/">Meet the full team <span data-react-icon="arrow-out"></span></a></div></div><div class="nav-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false">Patient Resources <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu"><a href="/reviews/">Patient reviews</a></div></div></nav><div class="nav-actions"><a class="btn" href="/appointment/">Book an Appointment <span><span data-react-icon="arrow-out"></span></span></a></div></div></header>`;
 }
 function footer() {
   const icon = (name) => `<span data-react-icon="${name}"></span>`;
@@ -950,63 +954,13 @@ function App() {
     document.addEventListener("keydown", onHeaderKeydown);
     document.addEventListener("click", onOutsideHeaderClick);
 
-    const welcomePopup = document.getElementById("homeVisitPopup");
-    const welcomeForm = document.getElementById("homeVisitForm");
-    const dismissWelcomePopup = () => {
-      if (!welcomePopup) return;
-      welcomePopup.classList.remove("is-open");
-      welcomePopup.setAttribute("aria-hidden", "true");
-      document.body.classList.remove("home-popup-open");
-      try {
-        localStorage.setItem("gad-home-welcome-form-dismissed-v2", "true");
-      } catch {}
-    };
-    const onWelcomePopupClick = (e) => {
-      if (e.target.closest("[data-popup-close]")) dismissWelcomePopup();
-    };
-    const onWelcomePopupKeydown = (e) => {
-      if (e.key === "Escape" && welcomePopup?.classList.contains("is-open"))
-        dismissWelcomePopup();
-    };
-    const onWelcomeFormSubmit = (e) => {
-      e.preventDefault();
-      sendAppointmentSubmission(
-        e.currentTarget,
-        document.getElementById("homeVisitFeedback"),
-      );
-    };
-    if (welcomePopup) {
-      welcomePopup.addEventListener("click", onWelcomePopupClick);
-      document.addEventListener("keydown", onWelcomePopupKeydown);
-      welcomeForm?.addEventListener("submit", onWelcomeFormSubmit);
-      let dismissed = false;
-      try {
-        dismissed =
-          localStorage.getItem("gad-home-welcome-form-dismissed-v2") === "true";
-      } catch {}
-      if (!dismissed) {
-        welcomePopup.classList.add("is-open");
-        welcomePopup.setAttribute("aria-hidden", "false");
-        document.body.classList.add("home-popup-open");
-        window.requestAnimationFrame(() =>
-          welcomeForm?.elements.namedItem("name")?.focus(),
-        );
-      }
-    }
-
     const slides = [
       {
         tag: "ORTHOPEDIC CARE",
         title: "Thoughtful care. A stronger next step.",
         text: "Orthopedic consultations for joint, bone and mobility concerns, with care guided by Dr. Parvinder Singh Arora.",
         cta: "Book an appointment",
-        photo: "/orthopedic-hero-banner.png",
-        mobilePhoto: "/mobile-orthopedic-hero.png",
-        photoPosition: "right center",
-        mobilePhotoPosition: "center top",
-        imageAlt: "Orthopedic care at GAD Clinics",
         logo: "/joint-replacement-logo.png",
-        logoAlt: "Joint Replacement Clinic logo",
         doctor: "Dr. Parvinder Singh Arora",
         specialty: "Orthopedics",
         theme: "orthopedics",
@@ -1016,13 +970,7 @@ function App() {
         title: "Care for every step of your fertility journey.",
         text: "Fertility, pregnancy and women’s health consultations with Dr. Simrandeep Kaur.",
         cta: "Book an appointment",
-        photo: "/ivf-hero-banner.png",
-        mobilePhoto: "/mobile-ivf-hero.png",
-        photoPosition: "right center",
-        mobilePhotoPosition: "center top",
-        imageAlt: "Fertility and gynaecology care at GAD Clinics",
         logo: "/little-steps-ivf-logo.png",
-        logoAlt: "Little Steps IVF logo",
         doctor: "Dr. Simrandeep Kaur",
         specialty: "IVF & Gynaecology",
         theme: "ivf",
@@ -1040,7 +988,7 @@ function App() {
       document.getElementById("heroTitle").textContent = slide.title;
       document.getElementById("heroText").textContent = slide.text;
       document.getElementById("heroCtaLabel").textContent = slide.cta;
-      const heroSection = document.querySelector(".home-hero");
+      const heroSection = document.querySelector(".home-video-hero");
       if (heroSection) heroSection.dataset.slide = slide.theme;
       const tagLogo = document.getElementById("heroTagLogo");
       if (tagLogo) {
@@ -1050,18 +998,6 @@ function App() {
       document.getElementById("heroDoctorName").textContent = slide.doctor;
       document.getElementById("heroDoctorSpecialty").textContent = slide.specialty;
       document.getElementById("heroSlideNumber").textContent = String(activeSlide + 1).padStart(2, "0");
-      const heroPhoto = document.getElementById("heroPhoto");
-      const photo = mobileHeroQuery.matches
-        ? slide.mobilePhoto || slide.photo
-        : slide.photo;
-      heroPhoto.style.backgroundImage = `url('${img(photo)}')`;
-      heroPhoto.style.backgroundPosition = mobileHeroQuery.matches
-        ? slide.mobilePhotoPosition || slide.photoPosition || "center top"
-        : slide.photoPosition || "center 46%";
-      heroPhoto.setAttribute("aria-label", slide.imageAlt);
-      const slideLogo = document.getElementById("heroSlideLogo");
-      slideLogo.src = slide.logo;
-      slideLogo.alt = slide.logoAlt;
       document
         .querySelectorAll(".dot")
         .forEach((dot, index) =>
@@ -1179,10 +1115,6 @@ function App() {
       );
       document.removeEventListener("keydown", onHeaderKeydown);
       document.removeEventListener("click", onOutsideHeaderClick);
-      welcomePopup?.removeEventListener("click", onWelcomePopupClick);
-      document.removeEventListener("keydown", onWelcomePopupKeydown);
-      welcomeForm?.removeEventListener("submit", onWelcomeFormSubmit);
-      document.body.classList.remove("home-popup-open");
       links
         ?.querySelectorAll("a")
         .forEach((link) => link.removeEventListener("click", closeMobileMenu));
