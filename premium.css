@@ -1993,3 +1993,43 @@ body.home-page .topline .wrap > span:last-child { display: inline-flex; }
 @media (max-width: 760px) {
   .home-about-image-note { right: 12px; bottom: 12px; width: min(270px, calc(100% - 24px)); }
 }
+
+/* About GAD: reference composition, with our warm beige palette and verified details. */
+body.home-page .home-about-section { padding: clamp(58px, 6vw, 82px) 0 clamp(68px, 7vw, 96px); background: #f5efe6; }
+body.home-page .home-about-grid { grid-template-columns: .82fr 1.18fr; align-items: center; gap: clamp(40px, 4.2vw, 66px); }
+body.home-page .home-about-visual { min-height: 0; overflow: visible; }
+body.home-page .home-about-visual > img { display: block; width: 100%; height: clamp(330px, 27vw, 410px); min-height: 0; border-radius: 12px; object-fit: cover; object-position: 48% 36%; box-shadow: 0 9px 24px #38291a12; }
+body.home-page .home-about-image-note { right: 18px; bottom: -28px; left: auto; display: flex; width: min(385px, 88%); min-height: 90px; flex-direction: row; align-items: flex-start; gap: 11px; padding: 20px; border: 1px solid #eee8df; border-radius: 12px; background: #fffdfa; box-shadow: 0 10px 24px #342b1d17; }
+.home-about-note-icon { display: grid; width: 22px; height: 22px; flex: 0 0 22px; place-items: center; color: #315c49; font-size: 19px; }
+body.home-page .home-about-image-note > span:last-child { display: flex; flex-direction: column; gap: 5px; color: #213b31; font: 400 12px/1.55 var(--font-ui); }
+body.home-page .home-about-image-note b { color: #15392d; font: 700 15px/1.25 var(--font-display); }
+body.home-page .home-about-image-note small { color: #66736c; font: 400 11px/1.55 var(--font-ui); }
+body.home-page .home-about-copy { padding: 0; border: 0; }
+body.home-page .home-about-copy > .eyebrow { color: #626e66; font: 700 10px/1.3 var(--font-ui) !important; letter-spacing: .13em; }
+body.home-page .home-about-copy h2 { max-width: 790px; margin: 11px 0 20px; color: #143a2f; font: 700 clamp(36px, 3.35vw, 48px)/1.17 Georgia, "Times New Roman", serif !important; letter-spacing: -.035em; text-wrap: pretty; }
+body.home-page .home-about-copy p { max-width: 760px; margin: 10px 0; color: #5e6861; font: 400 14px/1.72 var(--font-ui); }
+body.home-page .home-about-copy p.home-about-lead { margin-bottom: 18px; font-size: 15px; line-height: 1.62; }
+body.home-page .home-about-facts { gap: 14px; margin: 24px 0 25px; border: 0; }
+body.home-page .home-about-facts > div { min-height: 82px; justify-content: center; gap: 7px; padding: 12px 14px; border: 0; border-radius: 8px; background: #eee7dc; }
+body.home-page .home-about-facts > div:first-child { padding-left: 14px; }
+body.home-page .home-about-facts b { color: #173a30; font: 700 24px/1 Georgia, "Times New Roman", serif; }
+body.home-page .home-about-facts span { color: #66716a; font: 400 10px/1.4 var(--font-ui); }
+body.home-page .home-about-copy .home-inline-link { color: #173d32; font: 500 12px var(--font-ui); }
+@media (max-width: 980px) {
+  body.home-page .home-about-grid { grid-template-columns: .88fr 1.12fr; gap: 38px; }
+  body.home-page .home-about-copy h2 { font-size: clamp(33px, 4.3vw, 42px) !important; }
+  body.home-page .home-about-copy p { font-size: 12px; }
+}
+@media (max-width: 760px) {
+  body.home-page .home-about-section { padding: 48px 0 64px; }
+  body.home-page .home-about-grid { grid-template-columns: 1fr; gap: 54px; }
+  body.home-page .home-about-visual > img { height: clamp(265px, 70vw, 360px); }
+  body.home-page .home-about-image-note { right: 12px; bottom: -25px; width: min(350px, 90%); min-height: 78px; padding: 15px; }
+  body.home-page .home-about-copy h2 { max-width: 600px; font-size: clamp(32px, 8vw, 42px) !important; }
+  body.home-page .home-about-copy p, body.home-page .home-about-copy p.home-about-lead { font-size: 12px; }
+  body.home-page .home-about-facts { gap: 8px; margin: 20px 0; }
+  body.home-page .home-about-facts > div { min-height: 72px; padding: 10px; }
+  body.home-page .home-about-facts > div:first-child { padding-left: 10px; }
+  body.home-page .home-about-facts b { font-size: 20px; }
+  body.home-page .home-about-facts span { font-size: 9px; }
+}
