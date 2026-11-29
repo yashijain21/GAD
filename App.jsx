@@ -488,7 +488,7 @@ const specialityDetails = {
       "Arthroscopy",
       "Orthopedic Consultation",
     ],
-    image: "/orthopedic-hero.png",
+    image: "/mobile-orthopedic-hero.png",
     alt: "Orthopedic care at GAD Clinics",
   },
   "ivf-gynaecology": {
@@ -637,7 +637,7 @@ function galleryPage() {
   document.querySelector('meta[name="description"]').content =
     "View clinic, specialist and care images from GAD Advanced Clinics in Janakpuri.";
   const photos = [
-    ["/specialists-combined.png", "GAD Clinics specialists"],
+    ["/og-clinic-banner.png", "GAD Clinics specialists"],
     ["/about-clinic.png", "Clinic care setting"],
     ["/orthopedic-hero.png", "Orthopedic care"],
     ["/ivf-hero.png", "Fertility care"],
@@ -678,8 +678,8 @@ function doctorsPage() {
     "Meet the orthopedic and IVF specialists at GAD Advanced Clinics in Janakpuri, West Delhi.";
   return `${header()}<main>${pageHero("OUR DOCTORS", "Specialist care, centred on you.", "Meet the doctors leading orthopedic, fertility and gynaecology care at GAD Clinics.")}
     <section class="doctor-directory-section"><div class="wrap"><div class="doctor-directory-grid">${Object.entries(
-      doctors,
-    )
+    doctors,
+  )
       .map(([key, d]) => {
         const doctorUrl = `/doctors/${key === "parvinder" ? "dr-parvinder-singh-arora" : "dr-simrandeep-kaur"}/`;
         const photoUrl =
@@ -1014,8 +1014,11 @@ function App() {
         tagLogo.alt = "";
       }
       document.getElementById("heroDoctorName").textContent = slide.doctor;
-      document.getElementById("heroDoctorSpecialty").textContent = slide.specialty;
-      document.getElementById("heroSlideNumber").textContent = String(activeSlide + 1).padStart(2, "0");
+      document.getElementById("heroDoctorSpecialty").textContent =
+        slide.specialty;
+      document.getElementById("heroSlideNumber").textContent = String(
+        activeSlide + 1,
+      ).padStart(2, "0");
       document
         .querySelectorAll(".dot")
         .forEach((dot, index) =>
