@@ -2326,6 +2326,13 @@ body.home-page .home-treatment-cards em i { position: static; color: inherit; fo
 .treatment-service-copy { min-width: 0; overflow: hidden; }
 .treatment-service-copy > span { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
 
+/* Keep transparent doctor portraits whole so they blend into the profile hero. */
+.profile-hero { padding: 28px 0 0; }
+.profile-layout { align-items: stretch; }
+.profile-summary { align-self: center; }
+.profile-photo { display: flex; height: min(700px, 49vw); min-height: 590px; align-items: flex-end; justify-content: center; overflow: visible; border-radius: 0; background: transparent !important; box-shadow: none; }
+.profile-photo img { display: block; width: auto; height: 100%; max-width: 100%; object-fit: contain; object-position: center bottom; }
+
 @media (max-width: 900px) {
   .about-specialty-grid { gap: 15px; }
   .about-specialty-media { height: 190px; }
@@ -2341,6 +2348,9 @@ body.home-page .home-treatment-cards em i { position: static; color: inherit; fo
   .about-specialty-copy { padding: 19px; }
   .about-specialty-copy > p { font-size: 12px; }
   .about-specialty-copy li { font-size: 11px; }
+  .profile-hero { padding: 35px 0; }
+  .profile-layout { align-items: center; }
+  .profile-photo { height: 430px; min-height: 0; }
   .about-doctor-directory { grid-template-columns: minmax(0, 1fr) !important; width: 100%; }
   body.home-page .home-doctor-feature-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .treatment-service-card { height: 168px; min-height: 0; grid-template-columns: 108px minmax(0, 1fr); }
