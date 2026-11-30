@@ -195,7 +195,7 @@ const doctors = {
     experience: "15+ Years Experience",
     tag: "ORTHOPEDICS",
     photo: "one",
-    accent: "#a92e91",
+    accent: "#285b91",
     intro:
       "Dr. Parvinder Singh Arora is a highly accomplished Orthopaedic Surgeon with over 15 years of experience. He has a specialized interest in Arthroplasty (Joint Replacement) and Arthroscopy, having performed over 200 successful joint replacements and hundreds of trauma cases.",
     areas: [
@@ -230,7 +230,7 @@ const doctors = {
     experience: "20+ Years Experience",
     tag: "IVF & GYNAECOLOGY",
     photo: "two",
-    accent: "#ef5b9b",
+    accent: "#c84943",
     intro:
       "Dr. Simrandeep Kaur is a distinguished Gynaecologist, Infertility, and IVF specialist. She excels in fertility-enhancing surgeries and has successfully treated a wide spectrum of infertility cases, including recurrent IVF failure and unexplained causes.",
     areas: [
