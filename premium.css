@@ -2658,3 +2658,79 @@ body.home-page .hero.home-hero[data-slide="ivf"] { --hero-tone: #f2f7fb; --hero-
 #app .service-final-cta .btn { background: #356b9d; }
 #app header .nav .links > a[href="/contact/"] { color: inherit; }
 
+/* Show the complete clinic artwork on common laptop aspect ratios. */
+body.home-page .home-about-visual { aspect-ratio: 763 / 751; }
+body.home-page .home-about-visual > img {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 763 / 751;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+}
+#app .home-visit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#app .home-visit-card { min-width: 0; }
+#app .home-visit-map { min-width: 0; }
+#app .contact-map-stack { display: grid; min-width: 0; gap: 16px; }
+#app .contact-map-stack .map,
+#app .contact-map-stack .map iframe { min-height: 240px; }
+#app .contact-location-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; color: #356b9d; font: 600 12px/1.4 var(--font-ui); }
+@media (max-width: 760px) {
+  body.home-page .home-about-visual { aspect-ratio: auto; }
+  body.home-page .home-about-visual > img { height: auto; aspect-ratio: 763 / 751; }
+  #app .home-visit-grid { grid-template-columns: minmax(0, 1fr); }
+  #app .contact-map-stack .map,
+  #app .contact-map-stack .map iframe { min-height: 220px; }
+}
+
+/* Let mobile users open the doctors menu intentionally and tap either profile. */
+@media (max-width: 760px) {
+  header .nav .doctors-dropdown:hover .doctors-mega-menu,
+  header .nav .doctors-dropdown:focus-within .doctors-mega-menu { display: none !important; }
+  header .nav .doctors-dropdown .doctors-mega-menu.is-open { display: block !important; }
+  header .nav .doctors-mega-menu { max-height: none !important; overflow: visible !important; }
+  header .nav .doctors-mega-grid { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  header .nav .doctors-mega-card {
+    position: relative;
+    z-index: 1;
+    min-height: 96px;
+    grid-template-columns: 66px minmax(0, 1fr);
+    align-items: center;
+    padding: 11px;
+    pointer-events: auto;
+  }
+  header .nav .doctors-mega-card > span { min-width: 0; }
+  header .nav .doctors-mega-card strong { font-size: 15px; }
+  header .nav .doctors-mega-card em { font-size: 13px; }
+  header .nav .doctors-mega-card b { font-size: 13px; }
+}
+
+/* Keep both clinic addresses readable in the top bar on wide and narrow screens. */
+#app .topline .wrap { gap: 18px; }
+#app .topline .topline-locations { display: flex; flex: 1 1 auto; align-items: center; flex-wrap: nowrap; gap: 8px; white-space: nowrap; }
+#app .topline .topline-divider { padding: 0 3px; opacity: .8; }
+@media (max-width: 760px) {
+  #app .topline { height: auto !important; min-height: 44px; }
+  #app .topline .wrap { height: auto !important; min-height: 44px; justify-content: flex-start; padding-top: 7px; padding-bottom: 7px; }
+  #app .topline .topline-locations { flex-wrap: wrap; gap: 4px 7px; white-space: normal; font-size: 11px !important; line-height: 1.4; }
+  #app .topline .topline-locations > span:last-child { display: inline-flex !important; }
+  #app .topline .topline-locations [data-react-icon] { flex: 0 0 auto; }
+  #app .topline .wrap > a,
+  #app .topline .topline-hours { display: none !important; }
+}
+
+/* Raise the smallest copy sizes consistently while preserving the layout scale. */
+#app p { font-size: max(14px, 1em); }
+#app li { font-size: max(14px, 1em); }
+#app small { font-size: max(12px, 1em); }
+#app .eyebrow { font-size: max(12px, 1em) !important; }
+#app .btn { font-size: max(13px, 1em); }
+#app label { font-size: max(13px, 1em); }
+@media (max-width: 760px) {
+  #app p { font-size: max(14px, 1em); }
+  header .nav .links > a,
+  header .nav .links .dropdown-toggle { font-size: 14px; }
+  header .nav .dropdown-menu a { font-size: 13px; }
+}
+
