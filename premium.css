@@ -2458,3 +2458,103 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 #app .treatment-service-card:nth-child(even) .treatment-service-copy > button { color: #c64f67; }
 #app .home-proof-icon { background: #fbe8ed; color: #d3485a; }
 
+/* Keep appointment details legible on the light blue booking panel. */
+#app .home-booking-section { background: #fff; }
+#app .home-booking-intro .eyebrow { color: #356b9d; }
+#app .home-booking-intro h2 { color: #356b9d; }
+#app .home-booking-intro p { color: #566777; }
+#app .home-booking-contact a,
+#app .home-booking-contact > span { color: #405a70; }
+#app .home-booking-contact [data-react-icon] { color: #cf5362; }
+#app .home-booking-notice { border-color: #d9e5ee; background: #fff; color: #536577; }
+#app .home-booking-notice b { color: #356b9d; }
+#app .home-booking-form label { color: #465968; }
+#app .home-booking-form input,
+#app .home-booking-form select,
+#app .home-booking-form textarea { border-color: #d9e2e9; background: #fff; color: #344b5e; }
+#app .home-booking-form input::placeholder,
+#app .home-booking-form textarea::placeholder { color: #778796; opacity: 1; }
+#app .home-booking-form select:invalid { color: #657585; }
+
+/* More white space and clearer card edges in the trust section. */
+#app .home-trust-reviews { background: #fff; }
+#app .home-trust-points > div { border: 1px solid #e1e8ee; background: #f5f9fc; }
+#app .home-testimonial-panel { background: #fff7f8; }
+
+@media (max-width: 760px) {
+  #app .home-trust-panel > .home-inline-link {
+    display: flex;
+    width: fit-content;
+    max-width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 12px 0 0;
+    white-space: normal;
+  }
+  #app .home-trust-panel > .home-trust-contact-link { margin-top: 8px; }
+  #app .home-trust-points { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #app .home-trust-points > div { min-width: 0; overflow-wrap: anywhere; }
+  #app .home-trust-reviews-grid,
+  #app .home-testimonial-panel,
+  #app .home-trust-panel { min-width: 0; }
+  #app .home-testimonial-panel .testimonial-heading { flex-wrap: wrap; gap: 10px; }
+}
+
+@media (max-width: 380px) {
+  #app .home-trust-panel > .home-inline-link { font-size: 11px; }
+  #app .home-trust-points { gap: 7px; }
+  #app .home-trust-points > div { padding: 10px 8px; }
+}
+
+/* Give the trust and testimonial blocks a more deliberate, balanced layout. */
+#app .home-trust-reviews { padding: clamp(44px, 5.5vw, 76px) 0; background: #fff; }
+#app .home-trust-reviews-grid { gap: clamp(18px, 2.5vw, 34px); }
+#app .home-trust-panel,
+#app .home-testimonial-panel {
+  min-width: 0;
+  padding: clamp(20px, 2.5vw, 32px);
+  border: 1px solid #e1e8ee;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(48, 75, 99, .06);
+}
+#app .home-trust-panel { background: #f1f7fb; }
+#app .home-testimonial-panel { background: #fff8f8; }
+#app .home-trust-panel h2,
+#app .home-testimonial-panel h2 { font-size: clamp(27px, 2.6vw, 35px) !important; line-height: 1.18; }
+#app .home-trust-panel > p { max-width: 48ch; }
+#app .home-trust-points { gap: 10px; }
+#app .home-trust-points > div { border-color: #e1e9ef; background: #fff; }
+#app .home-trust-panel > .home-inline-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin: 8px 8px 0 0;
+  padding: 10px 13px;
+  border: 1px solid #dce6ed;
+  border-radius: 999px;
+  background: #fff;
+  color: #356b9d;
+  font-size: 11px;
+}
+#app .home-trust-panel > .home-trust-contact-link {
+  border-color: #f1d9dd;
+  background: #fff;
+  color: #b94354;
+}
+#app .home-testimonial-panel .testimonial-heading { flex-wrap: wrap; gap: 12px; }
+#app .home-testimonial-panel .home-quote { padding: 18px 20px; background: #fff; }
+
+/* Keep the Contact Us link neutral and make contact actions use the red accent. */
+#app header .nav .links > a[href="/contact/"] { color: #20262c; }
+#app .contact-card > .btn,
+#app .contact-form .btn { background: #cf5362; color: #fff; }
+#app .contact-card > .btn:hover,
+#app .contact-form .btn:hover { background: #bb4352; }
+
+@media (max-width: 760px) {
+  #app .home-trust-panel,
+  #app .home-testimonial-panel { padding: 18px; border-radius: 14px; }
+  #app .home-trust-panel > .home-inline-link { display: flex; width: fit-content; max-width: 100%; margin: 10px 0 0; }
+}
+
