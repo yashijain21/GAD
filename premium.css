@@ -3,15 +3,15 @@
   --forest-deep: #3e5d7b;
   --ivory: #f5f1e9;
   --sage: #a7b5a4;
-  --clay: #b88d72;
+  --clay: #de2527;
   --graphite: #292d2b;
   --paper: #fff;
   --line: #dedfd8;
   --muted: #66706a;
   --purple: var(--forest);
   --purple2: #526b5c;
-  --magenta: var(--clay);
-  --pink: var(--sage);
+  --magenta: #de2527;
+  --pink: #de2527;
   --lav: var(--ivory);
   --ink: var(--graphite);
   --shadow: 0 20px 60px rgba(32,60,54,.10);
@@ -1110,7 +1110,7 @@ h1, h2, h3, h4, p, a, button, summary, label, small, span, li { font-family: var
 .service-hero-description { max-width: 620px; margin: 0; color: #596a64; font-size: clamp(15px, 1.25vw, 17px); line-height: 1.75; }
 .service-hero-actions { gap: 13px; margin-top: 28px; }
 .service-hero-actions .btn { min-height: 54px; padding: 0 22px; border-radius: 8px; background: #356b9d; font-size: 13px; }
-.service-hero-actions .btn:hover { background: #cf5362; }
+.service-hero-actions .btn:hover { background: #de2527; }
 .service-hero-actions .btn.secondary { border-color: #cad8d2; color: #426f94; background: #fff; }
 .service-hero-actions .btn.secondary:hover { background: #edf5f1; }
 .service-doctor-note { display: flex; align-items: center; gap: 12px; width: fit-content; margin-top: 24px; padding: 11px 14px 11px 10px; border: 1px solid #e1e8e4; border-radius: 12px; background: #fff; color: #425d78; text-decoration: none; }
@@ -1259,7 +1259,7 @@ body.home-page .hero.home-hero {
 }
 body.home-page .hero.home-hero[data-slide="ivf"] {
   --hero-tone: #f9e8ef;
-  --hero-accent: #b72e70;
+  --hero-accent: #de2527;
   --hero-ink: #421537;
 }
 body.home-page .hero.home-hero:before { display: none; }
@@ -2377,15 +2377,15 @@ body.home-page .home-treatment-cards em i { position: static; color: inherit; fo
   --forest-deep: #496f92;
   --ivory: #f4efe3;
   --sage: #d7e7f3;
-  --clay: #d75c68;
+  --clay: #de2527;
   --graphite: #343b43;
   --paper: #fffdf8;
   --line: #e6dfd2;
   --muted: #68717a;
   --purple: #356b9d;
   --purple2: #7651a3;
-  --magenta: #cf5362;
-  --pink: #e464a0;
+  --magenta: #de2527;
+  --pink: #de2527;
   --lav: #fbf5df;
   --shadow: 0 12px 32px rgba(36, 59, 83, .08);
 }
@@ -2394,11 +2394,11 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 .about-specialities-section { background: #f4efe3; }
 .home-final-cta { background: #fbf0f2; }
 .service-final-cta { background: #eaf3f9; }
-.home-final-cta .btn, .about-specialty-card:nth-child(even) .btn { background: #cf5362; }
+.home-final-cta .btn, .about-specialty-card:nth-child(even) .btn { background: #de2527; }
 .service-final-cta .btn, .about-specialty-card:nth-child(odd) .btn { background: #356b9d; }
 .eyebrow { color: #428ab4; }
-.eyebrow:before, .home-dot, .scroll-progress span { background-color: #d75c68; }
-.links > a:after { background: #d75c68; }
+.eyebrow:before, .home-dot, .scroll-progress span { background-color: #de2527; }
+.links > a:after { background: #de2527; }
 #app h1, #app h2, #app h3, #app h4 {
   color: var(--forest);
   font-family: Helvetica, Arial, sans-serif !important;
@@ -2422,21 +2422,21 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 #app .home-video-hero { background: #416b8d; }
 #app .home-video-hero-shade { background: linear-gradient(90deg, rgb(31 55 78 / 74%) 0%, rgb(34 61 84 / 62%) 39%, rgb(41 72 97 / 23%) 72%, rgb(41 72 97 / 15%) 100%), linear-gradient(0deg, rgb(34 57 77 / 34%), transparent 54%); }
 #app .home-video-hero-copy h1 { color: #fff !important; }
-#app .home-video-hero-actions .btn { background: #cf5362; color: #fff; }
+#app .home-video-hero-actions .btn { background: #de2527; color: #fff; }
 #app .home-booking-panel { background: #eaf3f9; color: #354454; box-shadow: 0 12px 30px rgba(45, 76, 104, .08); }
 #app .home-booking-panel p { color: #596977; }
 #app .home-booking-panel .btn, #app .home-booking-form > .btn { background: #356b9d; color: #fff; }
 #app .home-speciality-section { background: #fbf4df; }
 #app .home-doctors-section { background: #fdf0f3; }
 #app .home-treatment-filters button.is-active { background: #356b9d; box-shadow: 0 2px 5px rgba(53, 107, 157, .18); }
-#app .home-speciality-card:nth-child(even) .btn { background: #cf5362; }
+#app .home-speciality-card:nth-child(even) .btn { background: #de2527; }
 #app .home-speciality-card:nth-child(odd) .btn { background: #356b9d; }
 #app footer { background: #366b9d; color: #f6f9fc; }
 #app footer h4 { color: #fff !important; }
 #app footer a, #app footer p, #app footer .brand-identity > span { color: #e8f1f8; }
 #app footer .footer-brand .brand-identity strong { color: #fff; }
 #app footer .footer-socials a { background: #ffffff22; color: #fff; }
-#app footer .footer-socials a:hover { background: #cf5362; color: #fff; }
+#app footer .footer-socials a:hover { background: #de2527; color: #fff; }
 #app .home-trust-strip { background: #eef5fa; }
 #app .home-testimonial-panel { background: #fff0f3; }
 #app .topline, body.home-page .topline { background: #366b9d; color: #fff; }
@@ -2444,19 +2444,19 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 #app .speciality-shade { background: linear-gradient(0deg, rgb(29 54 80 / 76%), rgb(45 79 109 / 5%) 74%); }
 #app .home-speciality-card-shade { background: linear-gradient(0deg, rgb(29 54 80 / 78%), transparent 75%); }
 #app .gallery-item > span, #app .doctor-directory-photo:after { background: linear-gradient(transparent, rgb(36 64 91 / 70%)); }
-#app .service-category i { background: #d75c68; }
+#app .service-category i { background: #de2527; }
 #app .service-hero-actions .btn, #app .treatment-quick-card .btn { background: #356b9d; }
-#app .service-hero-actions .btn:hover { background: #cf5362; }
-#app .service-hero-actions .btn.secondary { border-color: #cf5362; background: #cf5362; color: #fff; }
+#app .service-hero-actions .btn:hover { background: #de2527; }
+#app .service-hero-actions .btn.secondary { border-color: #de2527; background: #de2527; color: #fff; }
 #app .service-hero-actions .btn.secondary .site-icon,
 #app .service-hero-actions .btn.secondary [data-react-icon] { color: #fff; }
-#app .home-video-hero-controls .arrow:last-child { background: #cf5362; color: #fff; }
-#app .home-booking-form > .btn, #app .home-final-cta .btn { background: #cf5362; }
+#app .home-video-hero-controls .arrow:last-child { background: #de2527; color: #fff; }
+#app .home-booking-form > .btn, #app .home-final-cta .btn { background: #de2527; }
 #app .home-trust-panel { background: #e9f2f9; }
 #app .home-testimonial-panel { background: #fff0f3; }
 #app .treatment-service-card:nth-child(even) .treatment-service-copy > a,
-#app .treatment-service-card:nth-child(even) .treatment-service-copy > button { color: #c64f67; }
-#app .home-proof-icon { background: #fbe8ed; color: #d3485a; }
+#app .treatment-service-card:nth-child(even) .treatment-service-copy > button { color: #de2527; }
+#app .home-proof-icon { background: #fbe8ed; color: #de2527; }
 
 /* Keep appointment details legible on the light blue booking panel. */
 #app .home-booking-section { background: #fff; }
@@ -2465,7 +2465,7 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 #app .home-booking-intro p { color: #566777; }
 #app .home-booking-contact a,
 #app .home-booking-contact > span { color: #405a70; }
-#app .home-booking-contact [data-react-icon] { color: #cf5362; }
+#app .home-booking-contact [data-react-icon] { color: #de2527; }
 #app .home-booking-notice { border-color: #d9e5ee; background: #fff; color: #536577; }
 #app .home-booking-notice b { color: #356b9d; }
 #app .home-booking-form label { color: #465968; }
@@ -2540,7 +2540,7 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 #app .home-trust-panel > .home-trust-contact-link {
   border-color: #f1d9dd;
   background: #fff;
-  color: #b94354;
+  color: #de2527;
 }
 #app .home-testimonial-panel .testimonial-heading { flex-wrap: wrap; gap: 12px; }
 #app .home-testimonial-panel .home-quote { padding: 18px 20px; background: #fff; }
@@ -2548,9 +2548,9 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 /* Keep the Contact Us link neutral and make contact actions use the red accent. */
 #app header .nav .links > a[href="/contact/"] { color: #20262c; }
 #app .contact-card > .btn,
-#app .contact-form .btn { background: #cf5362; color: #fff; }
+#app .contact-form .btn { background: #de2527; color: #fff; }
 #app .contact-card > .btn:hover,
-#app .contact-form .btn:hover { background: #bb4352; }
+#app .contact-form .btn:hover { background: #de2527; }
 
 @media (max-width: 760px) {
   #app .home-trust-panel,
@@ -2584,7 +2584,7 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
 #app .home-speciality-card:nth-child(even) .btn:hover,
 #app .home-final-cta .btn:hover,
 #app .contact-card > .btn:hover,
-#app .contact-form .btn:hover { background: #bf1f22; }
+#app .contact-form .btn:hover { background: #de2527; }
 #app .service-category i,
 #app .home-booking-contact [data-react-icon],
 #app .home-proof-icon { color: #de2527; }
@@ -2732,5 +2732,432 @@ body.home-page .home-about-visual > img {
   header .nav .links > a,
   header .nav .links .dropdown-toggle { font-size: 14px; }
   header .nav .dropdown-menu a { font-size: 13px; }
+}
+
+/* GAD blue and red identity, with the homepage About + Services refresh. */
+:root {
+  --gad-navy: #0B2852;
+  --gad-blue: #16477F;
+  --gad-royal: #2464A5;
+  --gad-red: #de2527;
+  --gad-light: #EAF3FC;
+  --gad-soft: #F3F8FE;
+  --gad-text: #33465F;
+  --purple: var(--gad-navy);
+  --purple2: var(--gad-blue);
+  --magenta: var(--gad-red);
+  --pink: var(--gad-red);
+  --blue: var(--gad-royal);
+  --lav: var(--gad-soft);
+  --ink: var(--gad-navy);
+  --muted: #586b82;
+  --line: #dce8f5;
+  --shadow: 0 18px 44px rgba(11, 40, 82, .10);
+}
+
+#app { color: var(--gad-text); font-family: Inter, Arial, sans-serif; }
+#app :is(h1,h2,h3,h4) { font-family: "Playfair Display", Georgia, serif; letter-spacing: -.025em; }
+#app :is(.eyebrow, .home-inline-link, .btn, button, input, select, textarea) { font-family: Inter, Arial, sans-serif; }
+#app .btn { background: var(--gad-red); box-shadow: 0 8px 20px rgba(222,37,39,.16); }
+#app .btn:hover { background: #de2527; }
+#app .btn.secondary { color: var(--gad-blue); background: #fff; border-color: #cddded; box-shadow: none; }
+#app :is(.eyebrow, .home-inline-link, .text-link) { color: var(--gad-blue); }
+#app footer { background: var(--gad-navy); }
+#app .home-video-hero { --hero-accent: var(--gad-red); }
+#app .home-video-hero-actions .btn,
+#app .home-booking-form > .btn,
+#app .home-final-cta .btn { background: var(--gad-red); }
+#app .home-video-hero-controls .arrow { color: var(--gad-blue); }
+#app .faq summary { color: var(--gad-navy); }
+
+#app .home-about-section,
+#app .home-speciality-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 7% 18%, rgba(255,255,255,.96) 0 14%, transparent 39%),
+    radial-gradient(ellipse at 94% 88%, rgba(255,255,255,.8) 0 12%, transparent 36%),
+    linear-gradient(145deg, #eaf3fc 0%, #f3f8fe 56%, #e7f1fb 100%);
+}
+#app .home-about-section::before,
+#app .home-speciality-section::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: 42vw; height: 42vw; min-width: 360px; min-height: 360px;
+  right: -17vw; top: -26vw; border: 1px solid rgba(36,100,165,.10); border-radius: 48% 52% 63% 37%;
+  box-shadow: 0 0 0 34px rgba(255,255,255,.18), 0 0 0 68px rgba(36,100,165,.035);
+  transform: rotate(-22deg);
+}
+#app .home-about-section { padding: clamp(60px, 7vw, 98px) 0; }
+#app .home-about-grid { grid-template-columns: minmax(0,1.05fr) minmax(0,.95fr); gap: clamp(38px, 6vw, 78px); align-items: center; }
+#app .home-about-visual { min-width: 0; position: relative; padding: 14px 0 14px 14px; }
+#app .home-about-visual::before { content:""; position:absolute; z-index:-1; inset:0 11% 0 0; border-radius: 48% 38% 30% 45%; background: linear-gradient(140deg,#d5e9fa,#fff 72%); }
+#app .home-about-visual > img { display:block; width:100%; aspect-ratio: 1.12/1; object-fit: cover; object-position:center; border-radius: 28px 120px 28px 28px; box-shadow: 0 24px 54px rgba(11,40,82,.15); }
+#app .home-about-image-note { left: 0; bottom: 0; width: min(82%, 350px); border:1px solid rgba(210,227,244,.92); background:rgba(255,255,255,.94); box-shadow:0 15px 38px rgba(11,40,82,.10); backdrop-filter:blur(8px); }
+#app .home-about-note-icon { color:var(--gad-red); }
+#app .home-about-copy { min-width:0; }
+#app .home-about-copy h2 { max-width: 610px; margin:16px 0 20px; color:var(--gad-navy); font-size:clamp(32px,3.7vw,48px); line-height:1.12; }
+#app .home-about-highlight { color:var(--gad-red); font-style:italic; }
+#app .home-about-copy > p { color:var(--gad-text); line-height:1.78; }
+#app .home-about-copy .home-about-lead { color:var(--gad-blue); font-size:17px; font-weight:600; }
+#app .home-about-facts { gap:10px; margin:28px 0 23px; }
+#app .home-about-facts > div { flex:1; min-width:0; padding:16px 13px; border:1px solid #d8e7f5; border-radius:16px; background:rgba(255,255,255,.78); box-shadow:0 8px 24px rgba(11,40,82,.055); }
+#app .home-about-facts b { color:var(--gad-blue); font-family:"Playfair Display",Georgia,serif; }
+#app .home-about-facts span { color:#5a6f88; }
+
+#app .home-speciality-section { padding: clamp(58px, 6.5vw, 88px) 0; }
+#app .home-section-heading { margin-bottom:32px; }
+#app .home-speciality-section .home-section-heading > div { max-width: 760px; margin-inline:auto; text-align:center; }
+#app .home-speciality-section .eyebrow { justify-content:center; }
+#app .home-speciality-section h2 { margin:12px 0; color:var(--gad-navy); font-size:clamp(31px,3.6vw,46px); line-height:1.13; }
+#app .home-speciality-section .home-section-heading p { max-width:620px; margin:0 auto; color:#536983; font-size:16px; }
+#app .home-speciality-cards { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:stretch; }
+#app .home-speciality-card { min-width:0; overflow:hidden; border:1px solid rgba(205,223,241,.95); border-radius:24px; background:#fff; box-shadow:0 18px 42px rgba(11,40,82,.10); transition:transform .24s ease,box-shadow .24s ease; }
+#app .home-speciality-card:hover { transform:translateY(-5px); box-shadow:0 24px 50px rgba(11,40,82,.15); }
+#app .home-speciality-card-head { min-height:60px; padding:13px 18px; color:var(--gad-blue); background:#fff; }
+#app .home-speciality-card-head > span:nth-child(2) { color:var(--gad-blue); }
+#app .home-speciality-symbol { color:var(--gad-red); }
+#app .home-speciality-card-image { display:block; width:100%; height:clamp(210px,25vw,300px); object-fit:cover; }
+#app .home-speciality-card-content { padding:24px clamp(20px,2.5vw,32px) 28px; }
+#app .home-speciality-card-content h3 { color:var(--gad-navy); font-size:clamp(22px,2.2vw,28px); line-height:1.2; }
+#app .home-speciality-card-content > p { color:var(--gad-text); line-height:1.7; }
+#app .home-speciality-card-content ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 18px; margin:18px 0 24px; padding:0; list-style:none; }
+#app .home-speciality-card-content li { position:relative; padding-left:19px; color:#435a74; font-size:14px; line-height:1.45; }
+#app .home-speciality-card-content li::before { content:"✓"; position:absolute; left:0; top:0; color:var(--gad-red); font-weight:800; }
+#app .home-speciality-card-content > div { display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px; }
+#app .home-speciality-card-content > div > a:not(.btn) { color:var(--gad-blue); font-size:14px; font-weight:600; }
+#app .home-speciality-card-content > div > .btn { min-height:44px; }
+
+/* Apply the refreshed palette to remaining existing section layouts. */
+#app :is(.home-proof-band,.home-doctors-section,.home-patient-journey,.home-faq,.home-gallery-section,.home-booking-section,.home-trust-reviews) { color:var(--gad-text); }
+#app :is(.home-doctors-section,.home-patient-journey,.home-faq,.home-gallery-section) { background-color:var(--gad-soft); }
+#app :is(.home-doctor-feature,.home-quote,.home-trust-points > div,.home-visit-card) { border-color:#dce8f5; }
+#app :is(.home-doctor-feature h3,.home-trust-panel h2,.home-testimonial-panel h2,.home-patient-journey h2,.home-faq h2,.home-gallery-section h2) { color:var(--gad-navy); }
+#app :is(.home-doctor-feature .eyebrow,.home-trust-panel .eyebrow,.home-testimonial-panel .eyebrow) { color:var(--gad-blue); }
+#app :is(.home-proof-icon,.home-trust-points [data-react-icon]) { color:var(--gad-red); }
+#app .home-final-cta { background:linear-gradient(120deg,var(--gad-navy),var(--gad-blue)); }
+
+@media (max-width: 760px) {
+  #app .home-about-grid { grid-template-columns:minmax(0,1fr); gap:34px; }
+  #app .home-about-visual { width:min(100%,560px); margin-inline:auto; }
+  #app .home-about-visual > img { aspect-ratio:1.2/1; border-top-right-radius:84px; }
+  #app .home-about-copy h2 { font-size:clamp(30px,8vw,40px); }
+  #app .home-speciality-cards { grid-template-columns:minmax(0,1fr); gap:18px; }
+  #app .home-speciality-card-image { height:clamp(205px,58vw,300px); }
+  #app .home-speciality-card-content ul { gap:9px 12px; }
+  #app .home-about-facts > div { padding:13px 10px; }
+}
+@media (max-width: 420px) {
+  #app .home-speciality-card-content ul { grid-template-columns:minmax(0,1fr); }
+  #app .home-about-facts { gap:7px; }
+  #app .home-about-facts > div { padding:11px 8px; }
+}
+
+/* Carry the same soft blue waves and light details across the homepage. */
+#app :is(.home-proof-band,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section,.home-final-cta,footer) {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+}
+#app :is(.home-proof-band,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section)::before,
+#app :is(.home-proof-band,.home-about-section,.home-speciality-section,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section,.home-final-cta,footer)::after {
+  content:"";
+  position:absolute;
+  z-index:-1;
+  pointer-events:none;
+}
+#app :is(.home-proof-band,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section)::before {
+  width:clamp(220px,31vw,460px);
+  aspect-ratio:1;
+  right:-13%;
+  top:-52%;
+  border-radius:50%;
+  background:radial-gradient(circle at 40% 45%,rgba(255,255,255,.9) 0 2px,transparent 3px) 0 0/21px 21px,
+    radial-gradient(ellipse at center,rgba(36,100,165,.11),rgba(36,100,165,.035) 57%,transparent 70%);
+  opacity:.8;
+}
+#app :is(.home-proof-band,.home-about-section,.home-speciality-section,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section,.home-final-cta,footer)::after {
+  width:clamp(280px,38vw,560px);
+  aspect-ratio:1.7;
+  left:-12%;
+  bottom:-72%;
+  border:1px solid rgba(36,100,165,.16);
+  border-radius:50%;
+  box-shadow:0 0 0 20px rgba(255,255,255,.12),0 0 0 42px rgba(36,100,165,.045),0 0 0 64px rgba(255,255,255,.10);
+  transform:rotate(-12deg);
+}
+#app .home-final-cta::after,
+#app footer::after { border-color:rgba(255,255,255,.19); box-shadow:0 0 0 22px rgba(255,255,255,.055),0 0 0 46px rgba(255,255,255,.035); }
+
+#app .home-proof-band,
+#app .home-about-section,
+#app .home-speciality-section,
+#app .home-treatments-section,
+#app .home-doctors-section,
+#app .home-trust-reviews,
+#app .home-patient-journey,
+#app .home-gallery-section,
+#app .home-faq,
+#app .home-booking-section {
+  background-color:var(--gad-soft);
+  background-image:linear-gradient(132deg,rgba(234,243,252,.9),rgba(243,248,254,.97) 53%,rgba(230,241,252,.88));
+}
+#app .home-trust-panel,
+#app .home-booking-panel { position:relative; isolation:isolate; overflow:hidden; }
+#app .home-trust-panel::after,
+#app .home-booking-panel::after {
+  content:""; position:absolute; z-index:-1; width:240px; aspect-ratio:1; right:-92px; bottom:-150px;
+  border:1px solid rgba(36,100,165,.13); border-radius:50%;
+  box-shadow:0 0 0 18px rgba(36,100,165,.035),0 0 0 36px rgba(255,255,255,.24);
+  pointer-events:none;
+}
+#app .home-trust-panel { background-color:#eaf3fc; background-image:linear-gradient(145deg,#f7fbff,#eaf3fc); }
+#app .home-testimonial-panel { background-color:#f3f8fe; background-image:linear-gradient(135deg,#f3f8fe,#eaf3fc); }
+#app .home-booking-panel { background-color:#eaf3fc; background-image:linear-gradient(130deg,#eaf3fc,#f3f8fe 65%,#e4effb); }
+
+@media (max-width:760px) {
+  #app :is(.home-proof-band,.home-about-section,.home-speciality-section,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section,.home-final-cta,footer)::after {
+    left:-28%; bottom:-78%; opacity:.8;
+  }
+  #app :is(.home-proof-band,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section)::before { right:-30%; top:-58%; }
+}
+
+/* Alternate the homepage rhythm: white sections between sections using the supplied wave image. */
+#app :is(.home-about-section,.home-treatments-section,.home-trust-reviews,.home-gallery-section,.home-booking-section) {
+  background-color:#eaf3fc !important;
+  background-image:url("/gad-blue-wave-background.png") !important;
+  background-repeat:no-repeat !important;
+  background-position:center !important;
+  background-size:cover !important;
+}
+#app :is(.home-proof-band,.home-speciality-section,.home-doctors-section,.home-patient-journey,.home-faq) {
+  background-color:#fff !important;
+  background-image:none !important;
+}
+#app :is(.home-proof-band,.home-about-section,.home-speciality-section,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section)::before,
+#app :is(.home-proof-band,.home-about-section,.home-speciality-section,.home-treatments-section,.home-doctors-section,.home-trust-reviews,.home-patient-journey,.home-gallery-section,.home-faq,.home-booking-section,.home-final-cta,footer)::after {
+  content:none !important;
+}
+#app .home-trust-panel,
+#app .home-testimonial-panel,
+#app .home-booking-panel {
+  background-color:rgba(243,248,254,.92);
+  background-image:linear-gradient(135deg,rgba(243,248,254,.93),rgba(234,243,252,.92));
+}
+
+/* Restrained red details keep the navy footer tied to the clinic palette. */
+#app footer {
+  box-shadow:inset 0 3px 0 var(--gad-red);
+}
+#app footer .footer-grid h4::after {
+  content:"";
+  display:block;
+  width:24px;
+  height:2px;
+  margin-top:9px;
+  border-radius:2px;
+  background:var(--gad-red);
+}
+#app footer .footer-grid a:hover,
+#app footer .copyright a:hover { color:#de2527; }
+#app footer .footer-contact [data-react-icon] { color:#de2527; }
+#app footer .footer-socials a:hover { background:var(--gad-red); color:#fff; }
+#app footer {
+  background-color:var(--gad-navy);
+  background-image:url("/gad-footer-background.png");
+  background-repeat:no-repeat;
+  background-position:center bottom;
+  background-size:cover;
+}
+@media (max-width:760px) {
+  #app footer { background-size:auto 100%; background-position:right bottom; }
+}
+
+/* Reduce footer height and keep the social row compact on wide screens. */
+#app footer { padding:38px 0 20px; }
+#app footer .footer-grid { gap:24px 30px; }
+#app footer .footer-about p { margin:8px 0 14px; font-size:14px; line-height:1.55; }
+#app footer .footer-brand { margin-bottom:8px; }
+#app footer .footer-grid .footer-contact a { margin:8px 0; }
+#app footer .footer-clinic-hours { margin-top:12px; color:#e8f1f8; font:400 12px/1.55 Inter,Arial,sans-serif; }
+#app footer .footer-clinic-hours > b { display:block; margin:0 0 5px; color:#fff; font-weight:700; }
+#app footer .footer-clinic-hours > span { display:block; margin:3px 0; color:#d5e2f0; font-size:12px; }
+#app footer .copyright { margin-top:22px; padding-top:14px; }
+#app footer .footer-socials { gap:7px; margin-top:12px; }
+#app footer .footer-socials a { padding:5px 6px; font-size:12px; }
+@media (min-width:1450px) {
+  #app footer .footer-socials { flex-wrap:nowrap; }
+  #app footer .footer-socials a { padding:4px 5px; font-size:11px; }
+}
+@media (max-width:760px) {
+  #app footer { padding:30px 0 18px; }
+}
+
+/* Keep desktop navigation close to the brand while balancing links to the CTA. */
+@media (min-width:1200px) {
+  body.home-page header .nav {
+    justify-content:flex-start;
+    gap:clamp(18px,2vw,36px);
+  }
+  body.home-page header .nav .brand { flex:0 0 auto; }
+  body.home-page header .nav .links {
+    flex:1 1 auto;
+    min-width:0;
+    justify-content:space-between;
+    gap:clamp(12px,1.4vw,25px);
+  }
+  body.home-page header .nav .nav-actions { flex:0 0 auto; margin-left:0; }
+}
+
+/* Align the footer brand and link columns along one shared top edge. */
+#app footer .footer-grid { align-items:start; }
+#app footer .footer-grid h4 { margin-top:0; }
+#app footer .footer-about .footer-brand {
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:12px;
+  margin:0 0 16px;
+}
+#app footer .footer-about .footer-brand .brand-logos {
+  flex:0 0 auto;
+  width:auto;
+  justify-content:flex-start;
+}
+#app footer .footer-about .footer-brand .brand-identity { align-items:flex-start; }
+#app footer .footer-about p { max-width:36ch; }
+#app footer .footer-about .footer-clinic-hours { margin-top:12px; font-size:11px; line-height:1.45; }
+#app footer .footer-about .footer-clinic-hours > span { font-size:11px; }
+#app footer .copyright > span:first-child { color:#fff; }
+#app footer .copyright > span:last-child { color:#fff; }
+#app footer .copyright .developer-credit { color:#de2527; font-weight:700; }
+#app footer .copyright .developer-credit:hover { color:#fff; }
+@media (min-width:1100px) {
+  #app footer .footer-socials { flex-wrap:nowrap; gap:5px; }
+  #app footer .footer-socials a { gap:5px; padding:4px 5px; font-size:10px; white-space:nowrap; }
+}
+
+/* Show specialty-linked locations and the supplied clinic schedule in the hero. */
+#app .home-hero-hours {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  width:fit-content;
+  max-width:100%;
+  margin:18px 0 0;
+  padding:9px 13px;
+  border:1px solid rgba(255,255,255,.3);
+  border-radius:12px;
+  background:rgba(11,40,82,.48);
+  color:#fff;
+  font:500 12px/1.4 Inter,Arial,sans-serif;
+  backdrop-filter:blur(8px);
+}
+#app .home-hero-hours [data-react-icon] { flex:0 0 auto; color:#de2527; font-size:16px; }
+#app .home-hero-hours b { margin-right:7px; color:#fff; font-weight:700; }
+#app .home-hero-hours i { padding:0 5px; color:#de2527; font-style:normal; }
+#app .home-about-visual { background:transparent !important; }
+@media (max-width:760px) {
+  #app .home-hero-kicker {
+    display:grid;
+    grid-template-columns:30px minmax(0,1fr);
+    width:fit-content;
+    max-width:100%;
+    column-gap:8px;
+    row-gap:3px;
+  }
+  #app .home-hero-kicker-mark { grid-column:1; grid-row:1; }
+  #app .home-hero-kicker > #heroTag { grid-column:2; grid-row:1; }
+  #app .home-hero-kicker-divider { display:none; }
+  #app .home-hero-kicker .home-hero-location { display:block; grid-column:2; grid-row:2; font-size:9px; letter-spacing:.05em; }
+  #app .home-hero-hours { margin-top:14px; padding:8px 10px; font-size:11px; }
+}
+
+/* Match the reference services panel directly beneath the hero, on white. */
+#app .home-speciality-section {
+  padding:clamp(48px,5.2vw,72px) 0;
+  background:#fff !important;
+  background-image:none !important;
+}
+#app .home-speciality-section .home-section-heading { margin-bottom:24px; }
+#app .home-speciality-section .home-section-heading p { margin-top:8px; }
+#app .home-speciality-cards { gap:20px; }
+#app .home-speciality-card {
+  display:grid;
+  grid-template-columns:minmax(150px,.72fr) minmax(0,1fr);
+  grid-template-rows:58px 1fr;
+  min-height:270px;
+  min-width:0;
+  box-sizing:border-box;
+  align-items:stretch;
+  overflow:hidden;
+  border-radius:20px;
+  box-shadow:0 12px 30px rgba(11,40,82,.08);
+}
+#app .home-speciality-card-head {
+  grid-column:2;
+  grid-row:1;
+  display:flex;
+  align-items:center;
+  min-height:0;
+  padding:14px 20px 0;
+  background:transparent;
+}
+#app .home-speciality-card-head > img,
+#app .home-speciality-card-head .home-speciality-symbol { display:none; }
+#app .home-speciality-card-head > span:nth-child(2) {
+  width:fit-content;
+  padding:6px 11px;
+  border-radius:999px;
+  background:#fff0f0;
+  color:var(--gad-red);
+  font-size:11px;
+  letter-spacing:.03em;
+}
+#app .home-speciality-card-image {
+  grid-column:1;
+  grid-row:1 / 3;
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:100%;
+  min-height:270px;
+  margin:0;
+  border-radius:18px 0 0 18px;
+  object-fit:cover;
+  object-position:center;
+  box-sizing:border-box;
+}
+#app .home-speciality-ivf .home-speciality-card-image { object-position:center 62%; }
+#app .home-speciality-card-content {
+  grid-column:2;
+  grid-row:2;
+  min-width:0;
+  overflow-wrap:anywhere;
+  padding:8px 20px 20px;
+}
+#app .home-speciality-card-content h3 { font-size:clamp(19px,1.8vw,24px); }
+#app .home-speciality-card-content > p { margin:8px 0 12px; font-size:13px; line-height:1.5; }
+#app .home-speciality-card-content ul {
+  grid-template-columns:minmax(0,1fr);
+  gap:5px;
+  margin:10px 0 15px;
+}
+#app .home-speciality-card-content li { font-size:12px; }
+#app .home-speciality-card-content > div { gap:8px 12px; }
+#app .home-speciality-card-content > div > a:not(.btn) { font-size:12px; }
+#app .home-speciality-card-content > div > .btn { min-height:38px; padding:10px 14px; }
+@media (max-width:760px) {
+  #app .home-speciality-card { grid-template-columns:minmax(130px,.72fr) minmax(0,1fr); min-height:260px; }
+  #app .home-speciality-card-image { min-height:260px; }
+  #app .home-speciality-card-head { padding:12px 14px 0; }
+  #app .home-speciality-card-content { padding:7px 14px 16px; }
+  #app .home-speciality-card-content h3 { font-size:20px; }
+}
+@media (max-width:520px) {
+  #app .home-speciality-card { grid-template-columns:minmax(0,1fr); grid-template-rows:190px 52px auto; }
+  #app .home-speciality-card-image { grid-column:1; grid-row:1; min-height:0; height:190px; border-radius:18px 18px 0 0; }
+  #app .home-speciality-card-head { grid-column:1; grid-row:2; padding:10px 16px 0; }
+  #app .home-speciality-card-content { grid-column:1; grid-row:3; padding:4px 16px 18px; }
 }
 

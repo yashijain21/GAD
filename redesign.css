@@ -2,8 +2,8 @@
 :root {
   --purple: #30216f;
   --purple2: #68428d;
-  --magenta: #a92e91;
-  --pink: #e65396;
+  --magenta: #de2527;
+  --pink: #de2527;
   --blue: #239edb;
   --lav: #f3eff7;
   --ink: #29253b;
@@ -210,7 +210,7 @@ h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.0
 .map { border-radius: 14px; }
 footer { background: #211a42; }
 
-.scroll-progress span { background: linear-gradient(90deg,var(--magenta),var(--pink),#f3aa58); }
+.scroll-progress span { background: linear-gradient(90deg,var(--magenta),var(--pink),#de2527); }
 .reveal { transform: translateY(18px); }
 .reveal.visible { transform: translateY(0); }
 
