@@ -2558,3 +2558,103 @@ body, #app { color: var(--graphite); background: var(--paper); font-family: Helv
   #app .home-trust-panel > .home-inline-link { display: flex; width: fit-content; max-width: 100%; margin: 10px 0 0; }
 }
 
+/* Consolidated palette: clinical white and pale blue with a clear red accent. */
+:root {
+  --clay: #de2527;
+  --magenta: #de2527;
+  --pink: #de2527;
+  --paper: #fff;
+  --ivory: #f5f8fb;
+  --lav: #f4f8fb;
+}
+#app .eyebrow:before,
+#app .home-dot,
+#app .scroll-progress span,
+#app .links > a:after { background-color: #de2527; }
+#app .home-video-hero-actions .btn,
+#app .home-speciality-card:nth-child(even) .btn,
+#app .home-final-cta .btn,
+#app .about-specialty-card:nth-child(even) .btn,
+#app .service-hero-actions .btn.secondary,
+#app .service-hero-actions .btn:hover,
+#app .home-video-hero-controls .arrow:last-child,
+#app .home-booking-form > .btn,
+#app .contact-card > .btn,
+#app .contact-form .btn { background: #de2527; }
+#app .home-speciality-card:nth-child(even) .btn:hover,
+#app .home-final-cta .btn:hover,
+#app .contact-card > .btn:hover,
+#app .contact-form .btn:hover { background: #bf1f22; }
+#app .service-category i,
+#app .home-booking-contact [data-react-icon],
+#app .home-proof-icon { color: #de2527; }
+#app .home-proof-icon { background: #fff; }
+#app .home-trust-panel > .home-trust-contact-link { color: #de2527; border-color: #e7dfe0; }
+#app .contact-row .why-icon { color: #de2527; }
+#app footer .footer-socials a:hover { background: #de2527; }
+#app .treatment-service-card:nth-child(even) .treatment-service-copy > a,
+#app .treatment-service-card:nth-child(even) .treatment-service-copy > button { color: #de2527; }
+body.home-page .hero.home-hero { --hero-tone: #f2f7fb; --hero-accent: #356b9d; }
+body.home-page .hero.home-hero[data-slide="ivf"] { --hero-tone: #f2f7fb; --hero-accent: #de2527; }
+
+/* Replace the remaining sand and rose section fills with white or pale blue. */
+#app .home-about-section,
+#app .home-about-doctors,
+#app .home-speciality-band,
+#app .home-treatments,
+#app .home-doctor-card,
+#app .home-gallery-section,
+#app .home-trust-reviews,
+#app .home-booking-section,
+#app .home-treatments-section,
+#app .home-final-cta,
+#app .about-specialties-section,
+#app .about-specialities-section,
+#app .service-faq-section,
+#app .service-approach-section,
+#app .treatment-service-section,
+#app .doctor-directory-section,
+#app .treatment-specialist-section { background: #fff; }
+#app .home-speciality-section,
+#app .home-doctors-section,
+#app .home-patient-journey,
+#app .home-faq,
+#app .home-trust-panel,
+#app .home-booking-panel,
+#app .home-trust-points > div,
+#app .treatment-service-hero,
+#app .treatment-signals-section,
+#app .treatment-planning-section,
+#app .service-discussion-section,
+#app .service-related-section,
+#app .treatment-aside,
+#app .contact-form-wrap,
+#app .profile-hero,
+#app .profile-section,
+#app .section.soft { background: #f2f7fb; }
+#app .home-doctor-feature,
+#app .home-doctor-feature-ivf,
+#app .home-quote,
+#app .home-testimonial-panel,
+#app .home-visit-card,
+#app .home-booking-form,
+#app .home-booking-form input,
+#app .home-booking-form select,
+#app .home-booking-form textarea,
+#app .home-treatment-cards > a,
+#app .home-treatment-filters,
+#app .service-related-card,
+#app .service-visit-card,
+#app .contact-card,
+#app .about-specialty-card,
+#app .treatment-service-card,
+#app .doctor-directory-card,
+#app .doctors-mega-card { background: #fff; }
+#app .home-about-facts > div,
+#app .home-visit-card > div,
+#app .home-gallery-grid figcaption,
+#app .home-about-image-note,
+#app .service-topic-list > span { background: #f5f8fb; }
+#app .service-final-cta .btn { background: #356b9d; }
+#app header .nav .links > a[href="/contact/"] { color: inherit; }
+
