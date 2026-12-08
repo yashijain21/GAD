@@ -99,7 +99,7 @@ h2, h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.0
 .profile-photo.two { background-image: url('/dr-simrandeep-kaur.png'); background-position: center 18%; }
 .intro-art { display: block; overflow: hidden; background: #e9edf4; }
 .intro-art.combined-specialists { background-image: url('/specialists-combined.png'); background-size: cover; background-position: center; }
-.intro-art.about-page-art { background-image: url('/about-clinic.png'); background-size: cover; background-position: center; }
+.intro-art.about-page-art { background-image: url('/about-clinic.webp'); background-size: cover; background-position: center; }
 .intro-art.about-page-art:after { display: none; }
 .intro-art:after { z-index: 1; pointer-events: none; }
 .intro-badge { z-index: 3; }

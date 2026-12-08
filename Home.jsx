@@ -1,11 +1,25 @@
 import React from "react";
 
 function homeMarkup({ header, footer }) {
+  const orthoServices = [
+    "Robotic Joint Replacement", "Knee Replacement", "Hip Replacement",
+    "Fracture Management", "Joint Pain Relief", "Arthroscopy", "Orthopedic Consultation",
+  ];
+  const ivfServices = [
+    "IVF Treatment", "IUI Treatment", "Infertility Care",
+    "Fertility Evaluation", "Pregnancy Care", "Women’s Health",
+  ];
+  const serviceStrip = (type, title, items) => `<div class="dh-service-strip dh-service-strip-${type}" role="group" aria-label="${title}">
+    <div class="dh-service-strip-viewport"><div class="dh-service-strip-track" data-scroll-strip="${type}">
+      ${[0, 1, 2].map(() => `<div class="dh-service-strip-group" aria-hidden="true">${items.map((item) => `<span>${item}<i aria-hidden="true"></i></span>`).join("")}</div>`).join("")}
+    </div></div>
+    <ul class="dh-service-strip-sr-only">${items.map((item) => `<li>${item}</li>`).join("")}</ul>
+  </div>`;
   return `${header()}<main>
 
     <section class="dh-hero reveal">
       <div class="dh-hero-content">
-        <div class="dh-hero-pill" id="heroPill"><span class="dh-hero-pill-icon"><img id="heroTagLogo" src="/joint-replacement-logo.png" alt=""></span><span id="heroTag">ORTHOPEDIC CARE</span><span class="dh-hero-pill-sep"></span><span id="heroLocation">JANAKPURI &middot; RAJOURI GARDEN</span></div>
+        <div class="dh-hero-pill" id="heroPill"><span class="dh-hero-pill-icon"><img id="heroTagLogo" src="/joint-replacement-logo.png" alt=""></span><span id="heroTag">ORTHOPEDIC CARE</span><span class="dh-hero-pill-sep"></span><span id="heroLocation">JANAKPURI &middot; RAJOURI&nbsp;GARDEN</span></div>
         <p class="dh-hero-doctorline"><span id="heroDoctorName">Dr. Parvinder Singh Arora</span><span id="heroDoctorSpecialty">Orthopaedics</span></p>
         <h1 id="heroTitle">Thoughtful care.<br>A stronger next step.</h1>
         <p class="dh-hero-desc" id="heroText">Orthopedic consultations for joint, bone and mobility concerns, with care guided by Dr. Parvinder Singh Arora.</p>
@@ -27,28 +41,61 @@ function homeMarkup({ header, footer }) {
       </div>
     </section>
 
+    <section class="dh-service-strips" aria-label="GAD Clinic services">
+      ${serviceStrip("ortho", "Orthopaedic care", orthoServices)}
+      ${serviceStrip("ivf", "IVF &amp; fertility care", ivfServices)}
+    </section>
+
+    <section class="dh-care-journey" aria-labelledby="dh-care-journey-title">
+      <div class="wrap">
+        <div class="dh-care-journey-heading reveal">
+          <span class="eyebrow">NEW PATIENTS</span>
+          <h2 id="dh-care-journey-title">Your Care Journey, Step by Step</h2>
+          <p>A clear, comfortable approach to understanding your needs and planning the right care.</p>
+          <div class="dh-care-journey-actions">
+            <a class="dh-pill-cta" href="/appointment/">Book your first visit <span data-react-icon="arrow-right"></span></a>
+          </div>
+        </div>
+        <ol class="dh-care-journey-steps">
+          <li class="dh-care-journey-step reveal"><span class="dh-care-journey-number">01</span><span class="dh-care-journey-rule" aria-hidden="true"></span><div><h3>Consultation &amp; Understanding</h3><p>Understand your concerns, medical history, and expectations.</p></div></li>
+          <li class="dh-care-journey-step reveal"><span class="dh-care-journey-number">02</span><span class="dh-care-journey-rule" aria-hidden="true"></span><div><h3>Evaluation &amp; Personalised Plan</h3><p>Your specialist evaluates your needs and discusses an appropriate care plan.</p></div></li>
+          <li class="dh-care-journey-step reveal"><span class="dh-care-journey-number">03</span><span class="dh-care-journey-rule" aria-hidden="true"></span><div><h3>Treatment &amp; Ongoing Care</h3><p>Begin the recommended care with guidance and follow-up from the clinical team.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
 
     <section class="dh-proof" id="care" aria-label="Care at GAD Clinics"><div class="wrap dh-proof-grid">
-      <div class="reveal"><span class="dh-proof-icon" data-react-icon="doctor"></span><span><b>Specialist-led care</b><small>Consultations with experienced clinicians</small></span></div>
-      <div class="reveal"><span class="dh-proof-icon" data-react-icon="medical"></span><span><b>Two care teams</b><small>Orthopaedics and IVF &amp; gynaecology</small></span></div>
-      <div class="reveal"><span class="dh-proof-icon" data-react-icon="location"></span><span><b>Two clinic locations</b><small>Janakpuri and Rajouri Garden, Delhi</small></span></div>
-      <div class="reveal"><span class="dh-proof-icon" data-react-icon="heart"></span><span><b>Care with clarity</b><small>Understand options and next steps</small></span></div>
+      <div class="reveal"><span class="dh-proof-icon" data-react-icon="care-specialist"></span><span><b>Specialist-led care</b><small>Consultations with experienced clinicians</small></span></div>
+      <div class="reveal"><span class="dh-proof-icon" data-react-icon="care-teams"></span><span><b>Two care teams</b><small>Orthopaedics and IVF &amp; gynaecology</small></span></div>
+      <div class="reveal"><span class="dh-proof-icon" data-react-icon="care-location"></span><span><b>Two clinic locations</b><small>Janakpuri and Rajouri Garden, Delhi</small></span></div>
+      <div class="reveal"><span class="dh-proof-icon" data-react-icon="care-clarity"></span><span><b>Care with clarity</b><small>Understand options and next steps</small></span></div>
     </div></section>
 
 
-    <section class="dh-about reveal" id="about"><div class="wrap dh-about-grid">
-      <div class="dh-about-visual"><img src="/gad-doctors-home.png" alt="Dr. Parvinder Singh Arora and Dr. Simrandeep Kaur at GAD Clinics" loading="lazy"></div>
-      <div class="dh-about-copy">
-        <span class="eyebrow">ABOUT GAD CLINICS</span>
-        <h2>Healing with expertise &amp; care.<br>Two specialties, <em>one unified focus.</em></h2>
-        <p class="dh-about-lead">GAD Advanced Ortho Gynae &amp; Infertility Clinics brings orthopaedic care and reproductive medicine to Janakpuri and Rajouri Garden, Delhi.</p>
-        <p>Founded by Dr. Parvinder Singh Arora and Dr. Simrandeep Kaur, our clinic makes space for thoughtful consultations, careful assessment and clear conversations about the care options available to you.</p>
-        <div class="dh-about-stats">
-          <div><b>02</b><span>Specialist care teams</span></div>
-          <div><b>02</b><span>Clinic locations</span></div>
-          <div><b>Care</b><span>Planned around you</span></div>
-        </div>
-        <a class="dh-link" href="/about/">Discover our clinical philosophy <span data-react-icon="arrow-right"></span></a>
+    <section class="dh-doctors reveal" id="doctors"><div class="wrap">
+      <div class="dh-section-head dh-doctors-head"><div><span class="eyebrow">SENIOR LEADERSHIP</span><h2>Meet our expert team</h2><p>Dedicated specialists bringing years of clinical experience to Janakpuri and Dwarka.</p></div><a class="dh-link" href="/doctors/">Meet the full team <span data-react-icon="arrow-right"></span></a></div>
+      <div class="dh-doctor-grid">
+        <article class="dh-doctor-card reveal">
+          <img class="dh-doctor-portrait" src="/dr-parvinder-singh-arora.png" alt="Dr. Parvinder Singh Arora" loading="lazy">
+          <div class="dh-doctor-copy">
+            <span class="eyebrow">ORTHOPAEDICS &amp; JOINT REPLACEMENT</span>
+            <h3>Dr. Parvinder Singh Arora</h3>
+            <p>Orthopaedic surgeon focused on joint replacement, arthroscopy and mobility care.</p>
+            <a class="dh-link" href="/doctors/dr-parvinder-singh-arora/">View profile <span data-react-icon="arrow-right"></span></a>
+            <a class="dh-pill-cta dh-pill-cta-sm" href="/appointment/">Book consultation <span data-react-icon="arrow-right"></span></a>
+          </div>
+        </article>
+        <article class="dh-doctor-card dh-doctor-card-rose reveal">
+          <img class="dh-doctor-portrait" src="/dr-simrandeep-kaur.png" alt="Dr. Simrandeep Kaur" loading="lazy">
+          <div class="dh-doctor-copy">
+            <span class="eyebrow">IVF &amp; REPRODUCTIVE MEDICINE</span>
+            <h3>Dr. Simrandeep Kaur</h3>
+            <p>Consultant in infertility, IVF and endoscopic surgery, with an individualised approach to care.</p>
+            <a class="dh-link" href="/doctors/dr-simrandeep-kaur/">View profile <span data-react-icon="arrow-right"></span></a>
+            <a class="dh-pill-cta dh-pill-cta-rose dh-pill-cta-sm" href="/appointment/">Book consultation <span data-react-icon="arrow-right"></span></a>
+          </div>
+        </article>
       </div>
     </div></section>
 
@@ -86,17 +133,6 @@ function homeMarkup({ header, footer }) {
     </div></section>
 
 
-    <section class="dh-steps reveal"><div class="wrap">
-      <div class="dh-section-head"><div><span class="eyebrow">YOUR FIRST VISIT</span><h2>How care begins at GAD Clinics</h2><p>A clear path from your first enquiry to specialist-led treatment planning.</p></div></div>
-      <div class="dh-steps-grid">
-        <div class="dh-step reveal"><span class="dh-step-num">01</span><span class="dh-step-label">STEP ONE</span><h3>Book a consultation</h3><p>Request an appointment through the form, phone or walk-in. Choose your specialty and preferred doctor.</p></div>
-        <div class="dh-step reveal"><span class="dh-step-num">02</span><span class="dh-step-label">STEP TWO</span><h3>Specialist assessment</h3><p>Meet your specialist for a thorough assessment and discussion of your concerns and clinical history.</p></div>
-        <div class="dh-step reveal"><span class="dh-step-num">03</span><span class="dh-step-label">STEP THREE</span><h3>Care plan</h3><p>Receive a personalised treatment recommendation with clear explanations and next steps.</p></div>
-        <div class="dh-step reveal"><span class="dh-step-num">04</span><span class="dh-step-label">STEP FOUR</span><h3>Ongoing support</h3><p>Your care team stays with you through treatment, follow-ups and recovery milestones.</p></div>
-      </div>
-    </div></section>
-
-
     <section class="dh-treatments reveal" id="treatments"><div class="wrap">
       <div class="dh-section-head"><div><span class="eyebrow">TREATMENTS &amp; SERVICES</span><h2>Advanced care for better living.</h2><p>Explore the services offered by our orthopaedic and IVF &amp; gynaecology teams.</p></div>
       <div class="dh-treatment-filters" role="group" aria-label="Filter treatments"><button class="is-active" type="button" data-treatment-filter="all" aria-pressed="true">All</button><button type="button" data-treatment-filter="ortho" aria-pressed="false">Orthopaedics</button><button type="button" data-treatment-filter="ivf" aria-pressed="false">IVF</button></div></div>
@@ -109,29 +145,19 @@ function homeMarkup({ header, footer }) {
     </div></section>
 
 
-    <section class="dh-doctors reveal" id="doctors"><div class="wrap">
-      <div class="dh-section-head dh-doctors-head"><div><span class="eyebrow">SENIOR LEADERSHIP</span><h2>Meet our expert team</h2><p>Dedicated specialists bringing years of clinical experience to Janakpuri and Dwarka.</p></div><a class="dh-link" href="/doctors/">Meet the full team <span data-react-icon="arrow-right"></span></a></div>
-      <div class="dh-doctor-grid">
-        <article class="dh-doctor-card reveal">
-          <img class="dh-doctor-portrait" src="/dr-parvinder-singh-arora.png" alt="Dr. Parvinder Singh Arora" loading="lazy">
-          <div class="dh-doctor-copy">
-            <span class="eyebrow">ORTHOPAEDICS &amp; JOINT REPLACEMENT</span>
-            <h3>Dr. Parvinder Singh Arora</h3>
-            <p>Orthopaedic surgeon focused on joint replacement, arthroscopy and mobility care.</p>
-            <a class="dh-link" href="/doctors/dr-parvinder-singh-arora/">View profile <span data-react-icon="arrow-right"></span></a>
-            <a class="dh-pill-cta dh-pill-cta-sm" href="/appointment/">Book consultation <span data-react-icon="arrow-right"></span></a>
-          </div>
-        </article>
-        <article class="dh-doctor-card dh-doctor-card-rose reveal">
-          <img class="dh-doctor-portrait" src="/dr-simrandeep-kaur.png" alt="Dr. Simrandeep Kaur" loading="lazy">
-          <div class="dh-doctor-copy">
-            <span class="eyebrow">IVF &amp; REPRODUCTIVE MEDICINE</span>
-            <h3>Dr. Simrandeep Kaur</h3>
-            <p>Consultant in infertility, IVF and endoscopic surgery, with an individualised approach to care.</p>
-            <a class="dh-link" href="/doctors/dr-simrandeep-kaur/">View profile <span data-react-icon="arrow-right"></span></a>
-            <a class="dh-pill-cta dh-pill-cta-rose dh-pill-cta-sm" href="/appointment/">Book consultation <span data-react-icon="arrow-right"></span></a>
-          </div>
-        </article>
+    <section class="dh-about reveal" id="about"><div class="wrap dh-about-grid">
+      <div class="dh-about-visual"><img src="/gad-doctors-home.png" alt="Dr. Parvinder Singh Arora and Dr. Simrandeep Kaur at GAD Clinics" loading="lazy"></div>
+      <div class="dh-about-copy">
+        <span class="eyebrow">ABOUT GAD CLINICS</span>
+        <h2>Healing with expertise &amp; care.<br>Two specialties, <em>one unified focus.</em></h2>
+        <p class="dh-about-lead">GAD Advanced Ortho Gynae &amp; Infertility Clinics brings orthopaedic care and reproductive medicine to Janakpuri and Rajouri Garden, Delhi.</p>
+        <p>Founded by Dr. Parvinder Singh Arora and Dr. Simrandeep Kaur, our clinic makes space for thoughtful consultations, careful assessment and clear conversations about the care options available to you.</p>
+        <div class="dh-about-stats">
+          <div><b>02</b><span>Specialist care teams</span></div>
+          <div><b>02</b><span>Clinic locations</span></div>
+          <div><b>Care</b><span>Planned around you</span></div>
+        </div>
+        <a class="dh-link" href="/about/">Discover our clinical philosophy <span data-react-icon="arrow-right"></span></a>
       </div>
     </div></section>
 
@@ -152,16 +178,24 @@ function homeMarkup({ header, footer }) {
       </div>
       <div class="dh-testimonial-panel">
         <div class="dh-testimonial-head"><div><span class="eyebrow">PATIENT TESTIMONIALS</span><h2>What our patients say.</h2></div><a class="dh-link" href="/reviews/">Patient reviews <span data-react-icon="arrow-right"></span></a></div>
-        <article class="dh-quote reveal">
-          <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <blockquote>&ldquo;Dr. Parvinder Singh Arora is knowledgeable and diagnosed my condition accurately. He took the time to listen to my concerns, explained everything thoroughly, and made sure I was comfortable with the treatment plan.&rdquo;</blockquote>
-          <b>Suraj Prajapati <span>Knee arthroplasty patient &middot; 5/5</span></b>
-        </article>
-        <article class="dh-quote dh-quote-secondary reveal">
-          <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <blockquote>&ldquo;I&rsquo;m grateful to Dr. Simrandeep for guiding me smoothly through my pregnancy journey. Her expertise and compassionate care ensured all my doubts were addressed, especially during the early, anxious phases.&rdquo;</blockquote>
-          <b>Ankita Kashyap <span>Fertility care patient &middot; 5/5</span></b>
-        </article>
+        <div class="dh-quote-carousel" data-home-carousel role="region" aria-label="Patient reviews">
+          <div class="dh-quote-track" data-home-carousel-track tabindex="0" aria-label="Patient review slides">
+            <article class="dh-quote reveal">
+              <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>&ldquo;Dr. Parvinder Singh Arora is knowledgeable and diagnosed my condition accurately. He took the time to listen to my concerns, explained everything thoroughly, and made sure I was comfortable with the treatment plan.&rdquo;</blockquote>
+              <b>Suraj Prajapati <span>Knee arthroplasty patient &middot; 5/5</span></b>
+            </article>
+            <article class="dh-quote dh-quote-secondary reveal">
+              <div class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <blockquote>&ldquo;I&rsquo;m grateful to Dr. Simrandeep for guiding me smoothly through my pregnancy journey. Her expertise and compassionate care ensured all my doubts were addressed, especially during the early, anxious phases.&rdquo;</blockquote>
+              <b>Ankita Kashyap <span>Fertility care patient &middot; 5/5</span></b>
+            </article>
+          </div>
+          <div class="dh-carousel-dots" role="group" aria-label="Choose a patient review">
+            <button class="dh-carousel-dot is-active" type="button" data-home-carousel-dot aria-label="Show patient review 1" aria-pressed="true"></button>
+            <button class="dh-carousel-dot" type="button" data-home-carousel-dot aria-label="Show patient review 2" aria-pressed="false"></button>
+          </div>
+        </div>
         <p class="dh-disclaimer">Patient experiences are individual and reflect personal care outcomes.</p>
       </div>
     </div></section>
@@ -169,10 +203,17 @@ function homeMarkup({ header, footer }) {
 
     <section class="dh-gallery reveal"><div class="wrap">
       <div class="dh-section-head"><div><span class="eyebrow">A LOOK INSIDE GAD CLINICS</span><h2>Designed around your care.</h2><p>A welcoming place for clear conversations and specialist consultations.</p></div><a class="dh-link" href="/contact/">Plan your visit <span data-react-icon="arrow-right"></span></a></div>
-      <div class="dh-gallery-grid">
-        <figure class="reveal"><img src="https://www.drkmh.com/blogs/wp-content/uploads/2021/04/Blog-39-FertilityFAQ.jpg" alt="Care at GAD Clinics" loading="lazy"><figcaption>Care for every step forward</figcaption></figure>
-        <figure class="reveal"><img src="/knee-assessment.png" alt="Orthopaedic consultation" loading="lazy"><figcaption>Orthopaedic consultations</figcaption></figure>
-        <figure class="reveal"><img src="https://lavanyafertility.com/wp-content/uploads/2026/06/best-fertility-hospital-in-tirupati-lavanya-fertility.webp" alt="Fertility specialist at GAD Clinics" loading="lazy"><figcaption>Fertility and women's health</figcaption></figure>
+      <div class="dh-gallery-carousel" data-home-carousel role="region" aria-label="GAD Clinics photo gallery">
+        <div class="dh-gallery-grid" data-home-carousel-track tabindex="0" aria-label="Clinic photos">
+          <figure class="reveal"><img src="https://www.drkmh.com/blogs/wp-content/uploads/2021/04/Blog-39-FertilityFAQ.jpg" alt="Care at GAD Clinics" loading="lazy"><figcaption>Care for every step forward</figcaption></figure>
+          <figure class="reveal"><img src="/knee-assessment.png" alt="Orthopaedic consultation" loading="lazy"><figcaption>Orthopaedic consultations</figcaption></figure>
+          <figure class="reveal"><img src="https://lavanyafertility.com/wp-content/uploads/2026/06/best-fertility-hospital-in-tirupati-lavanya-fertility.webp" alt="Fertility specialist at GAD Clinics" loading="lazy"><figcaption>Fertility and women's health</figcaption></figure>
+        </div>
+        <div class="dh-carousel-dots" role="group" aria-label="Choose a clinic photo">
+          <button class="dh-carousel-dot is-active" type="button" data-home-carousel-dot aria-label="Show clinic photo 1" aria-pressed="true"></button>
+          <button class="dh-carousel-dot" type="button" data-home-carousel-dot aria-label="Show clinic photo 2" aria-pressed="false"></button>
+          <button class="dh-carousel-dot" type="button" data-home-carousel-dot aria-label="Show clinic photo 3" aria-pressed="false"></button>
+        </div>
       </div>
     </div></section>
 
