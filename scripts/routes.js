@@ -48,6 +48,12 @@ export const routePages = [
       "Read patient experiences shared about GAD Clinics in Janakpuri, West Delhi.",
   },
   {
+    path: "gallery",
+    title: "Clinic Gallery | Orthopaedic & IVF Care | GAD Clinics",
+    description:
+      "Explore orthopaedic care, IVF and women's health at GAD Clinics through our clinic gallery.",
+  },
+  {
     path: "treatments",
     title: "Treatments | GAD Advanced Clinics",
     description:

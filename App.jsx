@@ -477,7 +477,7 @@ function header() {
         </span>
       </div>
     </div>
-    <header><div class="nav"><a class="brand-identity" href="/" aria-label="GAD Clinics home"><img class="brand-logo" src="/joint-replacement-logo.png" alt="GAD Clinics logo"><strong>GAD</strong><span>ADVANCED ORTHO GYNAE &amp;<br>INFERTILITY CLINICS</span></a><button class="mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span data-react-icon="menu"></span></button><nav class="links" id="site-navigation"><a href="/">Home</a><a href="/about/">About Us</a><div class="nav-dropdown treatments-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="treatments-mega-menu">Treatments <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu treatments-mega-menu" id="treatments-mega-menu"><div class="mega-specialties">${groups.map((group, index) => `<details class="mega-specialty mega-specialty-${index === 0 ? "ortho" : "ivf"}" open><summary class="mega-specialty-heading"><span class="eyebrow">${group.label}</span><span class="mega-doctor">${group.doctor.name}</span><span class="mega-designation">${group.doctor.title}</span></summary><a class="mega-doctor-profile" href="${group.doctorUrl}">Meet ${group.doctor.name} <span data-react-icon="arrow-out"></span></a><div class="mega-treatment-links">${group.slugs.map((k) => `<a href="${treatmentHref(k)}">${treatments[k][0]}<span data-react-icon="arrow-out"></span></a>`).join("")}</div><a class="mega-all-link" href="${group.landing}">View all ${index === 0 ? "Orthopaedic" : "IVF"} treatments <span data-react-icon="arrow-right"></span></a></details>`).join("")}</div><a class="mega-overview-link" href="/treatments/">Explore all treatments <span data-react-icon="arrow-out"></span></a></div></div><div class="nav-dropdown doctors-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="doctors-mega-menu">Our Doctors <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu doctors-mega-menu" id="doctors-mega-menu"><span class="eyebrow">MEET YOUR SPECIALISTS</span><div class="doctors-mega-grid"><a class="doctors-mega-card doctors-mega-card-ortho" href="/doctors/dr-parvinder-singh-arora/"><img src="/dr-parvinder-singh-arora.png" alt=""><span><small>ORTHOPAEDICS</small><strong>Dr. Parvinder Singh Arora</strong><em>Joint replacement &amp; orthopaedic care</em><b>View profile <span data-react-icon="arrow-out"></span></b></span></a><a class="doctors-mega-card doctors-mega-card-ivf" href="/doctors/dr-simrandeep-kaur/"><img src="/dr-simrandeep-kaur.png" alt=""><span><small>IVF &amp; GYNAECOLOGY</small><strong>Dr. Simrandeep Kaur</strong><em>Fertility and women’s health</em><b>View profile <span data-react-icon="arrow-out"></span></b></span></a></div><a class="mega-overview-link" href="/doctors/">Meet the full team <span data-react-icon="arrow-out"></span></a></div></div><div class="nav-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false">Patient Resources <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu"><a href="/reviews/">Patient reviews</a></div></div><a href="/contact/">Contact Us</a><a class="mobile-menu-booking btn btn-primary" href="/appointment/">Book Appointment <span data-react-icon="arrow-out"></span></a></nav><div class="nav-actions"><span class="nav-phone"><span data-react-icon="phone"></span> +91 98711 89004</span><a class="btn btn-primary" href="/appointment/">Book Appointment <span data-react-icon="arrow-out"></span></a></div></div></header>`;
+    <header><div class="nav"><a class="brand-identity" href="/" aria-label="GAD Clinics home"><img class="brand-logo" src="/joint-replacement-logo.png" alt="GAD Clinics logo"><strong>GAD</strong><span>ADVANCED ORTHO GYNAE &amp;<br>INFERTILITY CLINICS</span></a><button class="mobile-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-navigation" aria-expanded="false"><span data-react-icon="menu"></span></button><nav class="links" id="site-navigation"><a href="/">Home</a><a href="/about/">About Us</a><div class="nav-dropdown treatments-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="treatments-mega-menu">Treatments <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu treatments-mega-menu" id="treatments-mega-menu"><div class="mega-specialties">${groups.map((group, index) => `<details class="mega-specialty mega-specialty-${index === 0 ? "ortho" : "ivf"}" open><summary class="mega-specialty-heading"><span class="eyebrow">${group.label}</span><span class="mega-doctor">${group.doctor.name}</span><span class="mega-designation">${group.doctor.title}</span></summary><a class="mega-doctor-profile" href="${group.doctorUrl}">Meet ${group.doctor.name} <span data-react-icon="arrow-out"></span></a><div class="mega-treatment-links">${group.slugs.map((k) => `<a href="${treatmentHref(k)}">${treatments[k][0]}<span data-react-icon="arrow-out"></span></a>`).join("")}</div><a class="mega-all-link" href="${group.landing}">View all ${index === 0 ? "Orthopaedic" : "IVF"} treatments <span data-react-icon="arrow-right"></span></a></details>`).join("")}</div><a class="mega-overview-link" href="/treatments/">Explore all treatments <span data-react-icon="arrow-out"></span></a></div></div><div class="nav-dropdown doctors-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="doctors-mega-menu">Our Doctors <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu doctors-mega-menu" id="doctors-mega-menu"><span class="eyebrow">MEET YOUR SPECIALISTS</span><div class="doctors-mega-grid"><a class="doctors-mega-card doctors-mega-card-ortho" href="/doctors/dr-parvinder-singh-arora/"><img src="/doctor1.png" alt=""><span><small>ORTHOPAEDICS</small><strong>Dr. Parvinder Singh Arora</strong><em>Joint replacement &amp; orthopaedic care</em><b>View profile <span data-react-icon="arrow-out"></span></b></span></a><a class="doctors-mega-card doctors-mega-card-ivf" href="/doctors/dr-simrandeep-kaur/"><img src="/dr-simrandeep-kaur.png" alt=""><span><small>IVF &amp; GYNAECOLOGY</small><strong>Dr. Simrandeep Kaur</strong><em>Fertility and women’s health</em><b>View profile <span data-react-icon="arrow-out"></span></b></span></a></div><a class="mega-overview-link" href="/doctors/">Meet the full team <span data-react-icon="arrow-out"></span></a></div></div><div class="nav-dropdown"><button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="patient-resources-menu">Patient Resources <span data-react-icon="chevron-down" class="dropdown-chevron"></span></button><div class="dropdown-menu" id="patient-resources-menu"><a href="/reviews/">Patient reviews</a><a href="/gallery/">Gallery</a></div></div><a href="/contact/">Contact Us</a><a class="mobile-menu-booking btn btn-primary" href="/appointment/">Book Appointment <span data-react-icon="arrow-out"></span></a></nav><div class="nav-actions"><a class="btn btn-primary" href="/appointment/">Book Appointment <span data-react-icon="arrow-out"></span></a></div></div></header>`;
 }
 function footer() {
   const icon = (name) => `<span data-react-icon="${name}"></span>`;
@@ -650,25 +650,23 @@ function reviewsPage() {
     "https://www.google.com/maps/search/?api=1&query=GAD+Advanced+Ortho+Gynae+Infertility+Clinics+Janakpuri";
   return `${header()}<main>${pageHero("PATIENT EXPERIENCES", "Words shared by our patients.", "Patient experiences from GAD Clinic. Individual experiences do not guarantee a particular treatment outcome.")}<section class="section"><div class="wrap reviews-page-grid">${patientReviews.map(([name, quote]) => `<article class="review-page-card"><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“${quote}”</blockquote><div class="reviewer-name">${name}<span>5/5 · Google review</span></div><a href="${source}" target="_blank" rel="noopener noreferrer">View clinic listing <span data-react-icon="arrow-out"></span></a></article>`).join("")}</div><div class="wrap"><p class="disclaimer">Reviews are reproduced from the clinic’s current website. Please read patient accounts as individual experiences, not expected treatment results.</p></div></section></main>${footer()}`;
 }
-function galleryPausedPage() {
-  document.title = "Page temporarily unavailable | GAD Clinics";
-  return `${header()}<main>${pageHero("GAD CLINICS", "This page is paused for now.", "The clinic gallery is temporarily unavailable.")}<section class="section"><div class="wrap"><a class="btn" href="/">Back to home <span data-react-icon="arrow-right"></span></a></div></section></main>${footer()}`;
-}
 function galleryPage() {
-  document.title = "Clinic Gallery | GAD Clinics";
+  document.title = "Clinic Gallery | Orthopaedic & IVF Care | GAD Clinics";
   document.querySelector('meta[name="description"]').content =
-    "View clinic, specialist and care images from GAD Advanced Clinics in Janakpuri.";
+    "Explore orthopaedic care, IVF and women's health at GAD Clinics through our clinic gallery.";
   const photos = [
-    ["/og-clinic-banner.png", "GAD Clinics specialists"],
-    ["/about-clinic.png", "Clinic care setting"],
-    ["/orthopedic-hero.png", "Orthopedic care"],
-    ["/ivf-hero.png", "Fertility care"],
-    ["/dr-parvinder-singh-arora.png", "Dr. Parvinder Singh Arora"],
-    ["/dr-simrandeep-kaur.png", "Dr. Simrandeep Kaur"],
-    ["/orthopedic-hero-banner.png", "Orthopedic clinic banner"],
-    ["/ivf-hero-banner.png", "Fertility clinic banner"],
+    ["/doctor1.png", "Dr. Parvinder Singh Arora", "orthopedic"],
+    ["/orthopedic-hero-banner.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/orthopedic-hero.png", "Orthopaedic specialist care", "orthopedic"],
+    ["/knee-assessment.png", "Knee assessment and consultation", "orthopedic"],
+    ["/fracture-management-patient.png", "Fracture management care", "orthopedic"],
+    ["/ivf-hero-banner.png", "IVF and fertility care at GAD Clinics", "ivf"],
+    ["/ivf-hero.png", "Fertility care", "ivf"],
+    ["/service-ivf.jpg", "IVF and women's health services", "ivf"],
+    ["/dr-simrandeep-kaur.png", "Dr. Simrandeep Kaur", "ivf"],
+    ["/mobile-ivf-hero.png", "Women’s health and fertility care", "ivf"],
   ];
-  return `${header()}<main>${pageHero("GAD CLINICS", "A closer look at our care.", "Explore the clinic’s specialist teams and care imagery.")}<section class="section"><div class="wrap gallery-grid">${photos.map(([src, alt]) => `<button class="gallery-item" data-lightbox="${src}" aria-label="View image: ${alt}"><img src="${src}" alt="${alt}" loading="lazy"><span>${alt}</span></button>`).join("")}</div><dialog class="gallery-lightbox" aria-label="Image viewer"><button class="lightbox-close" aria-label="Close image">×</button><img alt=""></dialog></section></main>${footer()}`;
+  return `${header()}<main>${pageHero("GAD CLINICS GALLERY", "A closer look at our care.", "Explore orthopaedic care, IVF and women's health at GAD Clinics.")}<section class="section gallery-section"><div class="wrap"><div class="gallery-filters" role="group" aria-label="Filter gallery images"><button class="is-active" type="button" data-gallery-filter="all" aria-pressed="true">All</button><button type="button" data-gallery-filter="orthopedic" aria-pressed="false">Orthopaedic Care</button><button type="button" data-gallery-filter="ivf" aria-pressed="false">IVF &amp; Women’s Health</button></div><div class="gallery-grid">${photos.map(([src, alt, category]) => `<button class="gallery-item" type="button" data-gallery-item="${category}" data-lightbox="${src}" aria-label="View image: ${alt}"><img src="${src}" alt="${alt}" loading="lazy"><span>${alt}</span></button>`).join("")}</div></div><dialog class="gallery-lightbox" aria-label="Image viewer"><button class="lightbox-close" aria-label="Close image">×</button><img alt=""></dialog></section></main>${footer()}`;
 }
 function appointmentPage() {
   document.title = "Book an Appointment | GAD Clinics";
@@ -692,7 +690,7 @@ function aboutPage() {
   return `${header()}<main class="about-page">${pageHero("ABOUT GAD CLINICS", "One clinic. Care for every step.", "Orthopedic, gynaecology and fertility consultations brought together in Janakpuri, West Delhi.", "about-page-hero")}
   <section class="section"><div class="wrap intro-grid"><div class="intro-art about-page-art" role="img" aria-label="GAD Clinics location in Delhi"></div><div class="intro-copy"><span class="eyebrow">OUR CLINIC</span><h2>Personal care, guided by specialists.</h2><p>GAD Advanced Ortho Gynae & Infertility Clinics provides orthopaedic, gynaecology and infertility care in Janakpuri, West Delhi. The clinic brings these specialties together under one identity, so patients can find the right consultation for their needs.</p><p>Orthopedic care is led by Dr. Parvinder Singh Arora, Senior Orthopedic and Robotic Joint Replacement Surgeon. Gynaecology and fertility care is led by Dr. Simrandeep Kaur, Gynecologist and Infertility & IVF Specialist.</p><p>Our focus is on listening to each patient, discussing appropriate options and providing compassionate care throughout the consultation process.</p><a class="btn" href="/doctors/">Meet our doctors <span data-react-icon="arrow-out"></span></a></div></div></section>
   ${careTeamSection}
-  <section class="section soft about-specialities-section"><div class="wrap"><div class="section-head center"><span class="eyebrow">OUR SPECIALTIES</span><h2>Two specialties, a shared commitment.</h2><p>Distinct areas of care, brought together in one welcoming clinic.</p></div><div class="about-specialty-grid"><article class="about-specialty-card specialty-orthopedics"><div class="about-specialty-media"><img src="https://drramkinkar.com/wp-content/uploads/2025/12/ChatGPT-Image-Jun-11-2026-11_27_57-AM.jpg" alt="Dr. Parvinder Singh Arora, orthopaedic surgeon at GAD Clinics" loading="lazy"><span>Orthopaedics · Joint care</span></div><div class="about-specialty-copy"><span class="eyebrow">ORTHOPAEDICS</span><h3>Supporting movement and mobility</h3><p>Dr. Parvinder Singh Arora leads consultations for joint, bone and mobility concerns. Visits focus on understanding symptoms, reviewing relevant history and discussing appropriate options.</p><ul><li>Knee and hip replacement consultations</li><li>Joint pain and mobility assessment</li><li>Fracture and arthroscopy care</li><li>Robotic-assisted options discussed when appropriate</li></ul><div><a class="btn" href="/specialities/orthopedics/">Explore orthopaedic care <span data-react-icon="arrow-right"></span></a><a href="/doctors/dr-parvinder-singh-arora/">Meet Dr. Parvinder</a></div></div></article><article class="about-specialty-card specialty-ivf"><div class="about-specialty-media"><img src="/ivf.jpg" alt="Dr. Simrandeep Kaur, fertility and IVF specialist at GAD Clinics" loading="lazy"><span>IVF · Fertility · Women’s health</span></div><div class="about-specialty-copy"><span class="eyebrow">IVF &amp; GYNAECOLOGY</span><h3>Care for fertility and women’s health</h3><p>Dr. Simrandeep Kaur provides consultations for fertility, pregnancy and gynaecological concerns. Patients can discuss their history, questions and possible next steps in a supportive setting.</p><ul><li>IVF, IUI and fertility evaluation</li><li>Infertility and reproductive health</li><li>Pregnancy and gynaecology consultations</li><li>PCOS and menstrual health discussions</li></ul><div><a class="btn" href="/specialities/ivf-gynaecology/">Explore fertility care <span data-react-icon="arrow-right"></span></a><a href="/doctors/dr-simrandeep-kaur/">Meet Dr. Simrandeep</a></div></div></article></div></div></section>
+  <section class="section soft about-specialities-section"><div class="wrap"><div class="section-head center"><span class="eyebrow">OUR SPECIALTIES</span><h2>Two specialties, a shared commitment.</h2><p>Distinct areas of care, brought together in one welcoming clinic.</p></div><div class="about-specialty-grid"><article class="about-specialty-card specialty-orthopedics"><div class="about-specialty-media"><img src="/doctor1.png" alt="Dr. Parvinder Singh Arora, orthopaedic surgeon at GAD Clinics" loading="lazy"><span>Orthopaedics · Joint care</span></div><div class="about-specialty-copy"><span class="eyebrow">ORTHOPAEDICS</span><h3>Supporting movement and mobility</h3><p>Dr. Parvinder Singh Arora leads consultations for joint, bone and mobility concerns. Visits focus on understanding symptoms, reviewing relevant history and discussing appropriate options.</p><ul><li>Knee and hip replacement consultations</li><li>Joint pain and mobility assessment</li><li>Fracture and arthroscopy care</li><li>Robotic-assisted options discussed when appropriate</li></ul><div><a class="btn" href="/specialities/orthopedics/">Explore orthopaedic care <span data-react-icon="arrow-right"></span></a><a href="/doctors/dr-parvinder-singh-arora/">Meet Dr. Parvinder</a></div></div></article><article class="about-specialty-card specialty-ivf"><div class="about-specialty-media"><img src="/ivf.jpg" alt="Dr. Simrandeep Kaur, fertility and IVF specialist at GAD Clinics" loading="lazy"><span>IVF · Fertility · Women’s health</span></div><div class="about-specialty-copy"><span class="eyebrow">IVF &amp; GYNAECOLOGY</span><h3>Care for fertility and women’s health</h3><p>Dr. Simrandeep Kaur provides consultations for fertility, pregnancy and gynaecological concerns. Patients can discuss their history, questions and possible next steps in a supportive setting.</p><ul><li>IVF, IUI and fertility evaluation</li><li>Infertility and reproductive health</li><li>Pregnancy and gynaecology consultations</li><li>PCOS and menstrual health discussions</li></ul><div><a class="btn" href="/specialities/ivf-gynaecology/">Explore fertility care <span data-react-icon="arrow-right"></span></a><a href="/doctors/dr-simrandeep-kaur/">Meet Dr. Simrandeep</a></div></div></article></div></div></section>
   <section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">WHAT TO EXPECT</span><h2>A clear, personal conversation about care.</h2><p>Each consultation is an opportunity to discuss your concerns with the appropriate specialist and understand possible next steps.</p></div><div class="visit-steps"><article class="visit-step"><span>01</span><h3>Tell us what brings you in</h3><p>Share your concerns and what you hope to discuss during your visit.</p></article><article class="visit-step"><span>02</span><h3>Talk with the specialist</h3><p>The doctor can discuss your history, questions and relevant care options with you.</p></article><article class="visit-step"><span>03</span><h3>Plan the next step together</h3><p>Discuss any recommended follow-up or next steps directly with the clinic team.</p></article></div><p class="disclaimer">Care recommendations depend on individual assessment. A consultation does not guarantee a particular treatment or outcome.</p></div></section>
   <section class="section"><div class="wrap booking-cta about-locations"><div class="about-locations-intro"><span class="eyebrow">VISIT GAD CLINICS</span><h2>Find the clinic that works for you.</h2><p>Visit us at either of our convenient Delhi locations.</p><a href="/contact/" class="btn">Contact GAD Clinics <span data-react-icon="arrow-out"></span></a></div><div class="about-location-grid"><article class="about-location-card"><span class="about-location-icon"><span data-react-icon="location"></span></span><span class="eyebrow">JANAKPURI</span><h3>Janakpuri Clinic</h3><p>C5A 321 A, Janak Puri, New Delhi</p><a href="https://www.google.com/maps/search/?api=1&amp;query=C5A+321+A+Janak+Puri+New+Delhi" target="_blank" rel="noopener noreferrer">Get directions <span data-react-icon="arrow-out"></span></a></article><article class="about-location-card"><span class="about-location-icon"><span data-react-icon="location"></span></span><span class="eyebrow">RAJOURI GARDEN</span><h3>Rajouri Garden Clinic</h3><p>E 22 A, Rajouri Garden, New Delhi 110027</p><a href="https://www.google.com/maps/search/?api=1&amp;query=E+22+A+Rajouri+Garden+New+Delhi+110027" target="_blank" rel="noopener noreferrer">Get directions <span data-react-icon="arrow-out"></span></a></article></div></div></section></main>${footer()}`;
 }
@@ -708,7 +706,7 @@ function doctorsPage() {
         const doctorUrl = `/doctors/${key === "parvinder" ? "dr-parvinder-singh-arora" : "dr-simrandeep-kaur"}/`;
         const photoUrl =
           key === "parvinder"
-            ? "/dr-parvinder-singh-arora.png"
+            ? "/doctor1.png"
             : "/dr-simrandeep-kaur.png";
         return `<article class="doctor-directory-card reveal ${key === "parvinder" ? "specialty-orthopedics" : "specialty-ivf"}"><a class="doctor-directory-photo" href="${doctorUrl}" aria-label="View ${d.name}'s profile"><img src="${photoUrl}" alt="${d.name}" loading="lazy"><span>${d.tag === "ORTHOPEDICS" ? "ORTHOPEDIC TEAM" : "IVF & GYNAECOLOGY TEAM"}</span></a><div class="doctor-directory-info"><span class="eyebrow">${d.tag}</span><h2><a href="${doctorUrl}">${d.name}</a></h2><p class="doctor-directory-title">${d.title}</p><div class="doctor-directory-credentials">${d.degrees}</div><div class="doctor-directory-experience"><span data-react-icon="clock"></span>${d.experience}</div><p class="doctor-directory-intro">${d.intro}</p><div class="doctor-directory-areas">${d.areas
           .slice(0, 3)
@@ -752,7 +750,7 @@ function treatmentPage(slug) {
     : "/treatments/orthopaedics/";
   const doctorImage = isIvf
     ? "/dr-simrandeep-kaur.png"
-    : "/dr-parvinder-singh-arora.png";
+    : "/doctor1.png";
   const pageTitle = `${name} in Janakpuri | GAD Clinics`;
   const pageDescription = `${name} consultations in Janakpuri, West Delhi with ${specialist.name}. Learn about assessment, care options and what to discuss at your visit.`;
   document.title = pageTitle;
@@ -926,7 +924,7 @@ function App() {
                       : specialitySlug
                         ? specialityPage(specialitySlug)
                         : path === "/gallery"
-                          ? galleryPausedPage()
+                          ? galleryPage()
                           : path === "/reviews"
                             ? reviewsPage()
                             : treatmentKey
@@ -1056,6 +1054,8 @@ function App() {
         specialty: "Orthopedics",
         location: "JANAKPURI · RAJOURI\u00a0GARDEN",
         theme: "orthopedics",
+        video: "/ortho.mp4",
+        poster: "/orthopedic-hero-banner.png",
       },
       {
         tag: "IVF & GYNAECOLOGY",
@@ -1067,6 +1067,8 @@ function App() {
         specialty: "IVF & Gynaecology",
         location: "JANAKPURI · RAJOURI\u00a0GARDEN",
         theme: "ivf",
+        video: "/Hero-Video.mp4",
+        poster: "/ivf-hero-banner.png",
       },
     ];
     let activeSlide = 0;
@@ -1084,6 +1086,15 @@ function App() {
       document.getElementById("heroCtaLabel").textContent = slide.cta;
       const heroSection = document.querySelector(".dh-hero");
       if (heroSection) heroSection.dataset.slide = slide.theme;
+      const heroVideo = document.getElementById("heroVideo");
+      const heroVideoSource = document.getElementById("heroVideoSource");
+      if (heroVideo && heroVideoSource) {
+        heroVideo.poster = slide.poster;
+        if (heroVideoSource.getAttribute("src") !== slide.video) {
+          heroVideoSource.src = slide.video;
+          heroVideo.load();
+        }
+      }
       const tagLogo = document.getElementById("heroTagLogo");
       if (tagLogo) {
         tagLogo.src = slide.logo;
@@ -1144,6 +1155,30 @@ function App() {
             selected === "all" || card.dataset.treatmentCategory === selected;
           card.classList.toggle("is-filter-hidden", !isVisible);
           card.setAttribute("aria-hidden", String(!isVisible));
+        });
+      };
+      button.addEventListener("click", handler);
+      return { button, handler };
+    });
+    const galleryFilterButtons = Array.from(
+      document.querySelectorAll("[data-gallery-filter]"),
+    );
+    const galleryItems = Array.from(
+      document.querySelectorAll("[data-gallery-item]"),
+    );
+    const galleryFilterHandlers = galleryFilterButtons.map((button) => {
+      const handler = () => {
+        const selected = button.dataset.galleryFilter;
+        galleryFilterButtons.forEach((filterButton) => {
+          const isActive = filterButton === button;
+          filterButton.classList.toggle("is-active", isActive);
+          filterButton.setAttribute("aria-pressed", String(isActive));
+        });
+        galleryItems.forEach((item) => {
+          const isVisible =
+            selected === "all" || item.dataset.galleryItem === selected;
+          item.classList.toggle("is-filter-hidden", !isVisible);
+          item.setAttribute("aria-hidden", String(!isVisible));
         });
       };
       button.addEventListener("click", handler);
@@ -1337,6 +1372,9 @@ function App() {
         dot.removeEventListener("click", handler),
       );
       treatmentFilterHandlers.forEach(({ button, handler }) =>
+        button.removeEventListener("click", handler),
+      );
+      galleryFilterHandlers.forEach(({ button, handler }) =>
         button.removeEventListener("click", handler),
       );
       if (carouselTimer !== null) window.clearInterval(carouselTimer);

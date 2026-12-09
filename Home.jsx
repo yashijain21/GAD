@@ -35,8 +35,8 @@ function homeMarkup({ header, footer }) {
         </div>
       </div>
       <div class="dh-hero-media-wrap">
-        <video class="dh-hero-media" autoplay muted loop playsinline poster="/orthopedic-hero-banner.png">
-          <source src="/Hero-Video.mp4" type="video/mp4">
+        <video id="heroVideo" class="dh-hero-media" autoplay muted loop playsinline poster="/orthopedic-hero-banner.png">
+          <source id="heroVideoSource" src="/ortho.mp4" type="video/mp4">
         </video>
       </div>
     </section>
@@ -77,7 +77,7 @@ function homeMarkup({ header, footer }) {
       <div class="dh-section-head dh-doctors-head"><div><span class="eyebrow">SENIOR LEADERSHIP</span><h2>Meet our expert team</h2><p>Dedicated specialists bringing years of clinical experience to Janakpuri and Dwarka.</p></div><a class="dh-link" href="/doctors/">Meet the full team <span data-react-icon="arrow-right"></span></a></div>
       <div class="dh-doctor-grid">
         <article class="dh-doctor-card reveal">
-          <img class="dh-doctor-portrait" src="/dr-parvinder-singh-arora.png" alt="Dr. Parvinder Singh Arora" loading="lazy">
+          <img class="dh-doctor-portrait" src="/doctor1.png" alt="Dr. Parvinder Singh Arora" loading="lazy">
           <div class="dh-doctor-copy">
             <span class="eyebrow">ORTHOPAEDICS &amp; JOINT REPLACEMENT</span>
             <h3>Dr. Parvinder Singh Arora</h3>
