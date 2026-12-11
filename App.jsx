@@ -672,16 +672,22 @@ function galleryPage() {
   document.querySelector('meta[name="description"]').content =
     "Explore orthopaedic care, IVF and women's health at GAD Clinics through our clinic gallery.";
   const photos = [
-    ["/doctor1.png", "Dr. Parvinder Singh Arora", "orthopedic"],
-    ["/orthopedic-hero-banner.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
-    ["/orthopedic-hero.png", "Orthopaedic specialist care", "orthopedic"],
-    ["/knee-assessment.png", "Knee assessment and consultation", "orthopedic"],
-    ["/fracture-management-patient.png", "Fracture management care", "orthopedic"],
-    ["/ivf-hero-banner.png", "IVF and fertility care at GAD Clinics", "ivf"],
-    ["/ivf-hero.png", "Fertility care", "ivf"],
-    ["/service-ivf.jpg", "IVF and women's health services", "ivf"],
-    ["/dr-simrandeep-kaur.png", "Dr. Simrandeep Kaur", "ivf"],
-    ["/mobile-ivf-hero.png", "Women’s health and fertility care", "ivf"],
+    ["/ortho1.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho2.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho3.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho4.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho5.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho6.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho7.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho8.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho9.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho10.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho11.png", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho12.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ortho13.jpeg", "Orthopaedic care at GAD Clinics", "orthopedic"],
+    ["/ivf1.jpeg", "IVF and women’s health at GAD Clinics", "ivf"],
+    ["/ivf2.jpeg", "IVF and women’s health at GAD Clinics", "ivf"],
+    ["/ivf3.jpeg", "IVF and women’s health at GAD Clinics", "ivf"],
   ];
   return `${header()}<main>${pageHero("GAD CLINICS GALLERY", "A closer look at our care.", "Explore orthopaedic care, IVF and women's health at GAD Clinics.")}<section class="section gallery-section"><div class="wrap"><div class="gallery-filters" role="group" aria-label="Filter gallery images"><button class="is-active" type="button" data-gallery-filter="all" aria-pressed="true">All</button><button type="button" data-gallery-filter="orthopedic" aria-pressed="false">Orthopaedic Care</button><button type="button" data-gallery-filter="ivf" aria-pressed="false">IVF &amp; Women’s Health</button></div><div class="gallery-grid">${photos.map(([src, alt, category]) => `<button class="gallery-item" type="button" data-gallery-item="${category}" data-lightbox="${src}" aria-label="View image: ${alt}"><img src="${src}" alt="${alt}" loading="lazy"><span>${alt}</span></button>`).join("")}</div></div><dialog class="gallery-lightbox" aria-label="Image viewer"><button class="lightbox-close" aria-label="Close image">×</button><img alt=""></dialog></section></main>${footer()}`;
 }

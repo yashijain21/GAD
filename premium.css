@@ -3008,7 +3008,10 @@ body:not(.home-page) header {
   border: 0;
   backdrop-filter: none;
 }
-body:not(.home-page) .topline-wrap { width: 100%; }
+body:not(.home-page) .topline-wrap {
+  width: 100%;
+  background: var(--c-accent);
+}
 body:not(.home-page) .topline {
   width: 100%;
   max-width: none;
