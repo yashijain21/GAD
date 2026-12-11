@@ -778,6 +778,7 @@ footer a:hover { color: #fff; }
   background: rgba(30,50,52,.92);
   display: flex; align-items: center; justify-content: center;
 }
+dialog.gallery-lightbox:not([open]) { display: none; }
 .gallery-lightbox::backdrop { background: transparent; }
 .gallery-lightbox img { max-width: 90vw; max-height: 90vh; border-radius: 12px; }
 .lightbox-close {
@@ -3008,10 +3009,7 @@ body:not(.home-page) header {
   border: 0;
   backdrop-filter: none;
 }
-body:not(.home-page) .topline-wrap {
-  width: 100%;
-  background: var(--c-accent);
-}
+body:not(.home-page) .topline-wrap { width: 100%; }
 body:not(.home-page) .topline {
   width: 100%;
   max-width: none;
